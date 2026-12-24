@@ -60,15 +60,19 @@ L’objectif est de produire des mesures, des traces, des méthodes et des preuv
 
 ## Explorer l’Observatoire
 
-L’Observatoire mène actuellement des programmes publics de mesure récurrents et documente des articulations expérimentales autour des signaux de mesure runtime NeoMundi.
+Les observations en cours sont publiées sur Station. Les archives permettent de retrouver les résultats et le protocole de chaque série.
 
-### [Explorer la Météo des IA NeoMundi →](https://github.com/neomundi-io/neomundi-ai-weather)
+<a id="explorer-la-météo-des-ia-neomundi-"></a>
 
-Observation quotidienne du comportement d’un panel fixe de systèmes d’IA soumis aux mêmes questions, avec un signal synthétique de niveau d’attention et une question du jour traduite en plusieurs langues.
+### [Consulter le baromètre métier sur Station](https://station.neomundi.org/meteo/)
 
-### [Voir le Baromètre hebdomadaire des IA →](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+Suivez les réponses de plusieurs modèles à des questions professionnelles répétées dans des conditions documentées. Les [anciens widgets de la Météo des IA](https://github.com/neomundi-io/neomundi-ai-weather) restent disponibles pour consultation historique.
 
-Suivi longitudinal de la stabilité, de la variation sémantique, des signaux de risque factuel, de la couverture de mesure et de la dérive comportementale au fil de périodes d’observation répétées.
+<a id="voir-le-baromètre-hebdomadaire-des-ia-"></a>
+
+### [Revoir les 13 cycles du baromètre hebdomadaire](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer/blob/main/README.fr.md)
+
+La série publique s’est terminée le 13 septembre 2026. Le baromètre métier suit un autre protocole. Une comparaison directe entre leurs résultats serait trompeuse.
 
 ### [Explorer la Cartographie mensuelle du comportement des IA →](https://github.com/neomundi-io/ai-behavior-cartography)
 
@@ -136,19 +140,19 @@ L’Observatoire organise actuellement une partie de ses travaux publics de mesu
 
 ### Baromètre hebdomadaire des IA
 
-Le Baromètre hebdomadaire effectue des mesures répétées visant à détecter la variation comportementale et la dérive dans le temps.
+Le baromètre hebdomadaire suivait les variations des réponses au fil des 13 cycles publiés.
 
-Il observe si les systèmes d’IA :
+Les mesures portaient sur les questions suivantes.
 
-- restent stables au fil d’exécutions répétées ;
-- changent de régime de réponse ;
-- présentent une variation sémantique ;
-- produisent des signaux de risque factuel ;
-- montrent des changements de couverture de mesure ;
-- se comportent différemment d’une période d’observation à l’autre.
+- La réponse reste-t-elle stable au fil des essais ?
+- Le modèle change-t-il de stratégie de réponse ?
+- Le sens de la réponse évolue-t-il ?
+- Quels signaux de risque factuel apparaissent ?
+- La couverture des mesures varie-t-elle ?
+- Quels écarts observe-t-on entre deux périodes ?
 
-**Dépôt :**  
-[NeoMundi Weekly AI Barometer](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+**Archives de la série**
+[Baromètre hebdomadaire des IA](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer/blob/main/README.fr.md)
 
 Le dépôt comprend la méthodologie publique, la baseline de référence, les publications hebdomadaires, les données agrégées, les définitions des métriques, les limites d’interprétation, les manifestes de publication et les informations de provenance.
 
@@ -175,7 +179,7 @@ Le programme peut comprendre des mesures portant sur :
 **Dépôt :**  
 [NeoMundi AI Behaviour Cartography](https://github.com/neomundi-io/ai-behavior-cartography)
 
-La Cartographie fournit une vue comparative, tandis que le Baromètre fournit un suivi temporel. Ensemble, ils soutiennent l’observation intersystèmes et longitudinale.
+La Cartographie compare les systèmes. Les archives du Baromètre permettent de suivre les variations dans le temps sur les treize cycles publiés.
 
 ---
 
@@ -413,7 +417,7 @@ Les données, scripts, méthodologies, publications et artefacts techniques dét
 
 - **Site officiel — anglais :** [neomundi.org/en/home](https://neomundi.org/en/home)
 - **Site officiel — français :** [neomundi.org](https://neomundi.org)
-- **Baromètre hebdomadaire des IA :** [github.com/neomundi-io/NeoMundi-Weekly-Barometer](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+- [Baromètre hebdomadaire, archives des 13 cycles](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer/blob/main/README.fr.md)
 - **Cartographie mensuelle du comportement des IA :** [github.com/neomundi-io/ai-behavior-cartography](https://github.com/neomundi-io/ai-behavior-cartography)
 - **Cadre des stations distribuées :** [github.com/neomundi-io/neomundi-distributed-stations](https://github.com/neomundi-io/neomundi-distributed-stations)
 - **Démonstration ControlTower :** [controltower.neomundi.io/welcome](https://controltower.neomundi.io/welcome)

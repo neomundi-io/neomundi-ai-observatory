@@ -60,15 +60,19 @@ Its purpose is to produce measurements, traces, methods and public evidence that
 
 ## Explore the Observatory
 
-The Observatory currently operates recurring public measurement programmes and documents experimental articulations around NeoMundi runtime measurement signals.
+Station publishes current observations. The archives preserve the methods and results of earlier series.
 
-### [Explore NeoMundi AI Weather →](https://github.com/neomundi-io/neomundi-ai-weather)
+<a id="explore-neomundi-ai-weather-"></a>
 
-Daily observation of the behaviour of a fixed panel of AI systems exposed to the same questions, with a synthetic attention-level signal and a Question of the Day translated into multiple languages.
+### [Explore the current professional benchmark on Station](https://station.neomundi.org/meteo/)
 
-### [View the Weekly AI Barometer →](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+See how several models respond to repeated professional tasks under documented conditions. The [original AI Weather widgets](https://github.com/neomundi-io/neomundi-ai-weather) are available for historical reference.
 
-Longitudinal monitoring of stability, semantic variation, factual-risk signals, measurement coverage and behavioural drift across repeated observation periods.
+<a id="view-the-weekly-ai-barometer-"></a>
+
+### [Review the 13 cycles of the Weekly AI Barometer](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+
+The public series ended on 13 September 2026. The current benchmark uses a different protocol, so a direct comparison between the series would be misleading.
 
 ### [Explore the Monthly AI Behaviour Cartography →](https://github.com/neomundi-io/ai-behavior-cartography)
 
@@ -136,9 +140,9 @@ The Observatory currently organises its public measurement work around two recur
 
 ### Weekly AI Barometer
 
-The Weekly AI Barometer conducts repeated measurements designed to detect behavioural variation and drift over time.
+The Weekly AI Barometer tracked changes in model behaviour across its 13 published cycles.
 
-It observes whether AI systems:
+The series examined whether AI systems could do the following.
 
 - remain stable across repeated executions;
 - change response regime;
@@ -147,7 +151,7 @@ It observes whether AI systems:
 - show changes in measurement coverage;
 - behave differently from one observation period to another.
 
-**Repository:**  
+**Series archive**
 [NeoMundi Weekly AI Barometer](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
 
 The repository includes:
@@ -185,7 +189,7 @@ The programme may include measurements related to:
 **Repository:**  
 [NeoMundi AI Behaviour Cartography](https://github.com/neomundi-io/ai-behavior-cartography)
 
-The Cartography provides a comparative view, while the Weekly Barometer provides temporal monitoring. Together, they support both cross-system and longitudinal observation.
+Cartography compares systems. The archived Weekly Barometer lets readers track differences over time across its thirteen published cycles.
 
 ---
 
@@ -485,7 +489,7 @@ Detailed datasets, scripts, methodologies, releases and technical artefacts are 
 
 - **Official website — English:** [neomundi.org/en/home](https://neomundi.org/en/home)
 - **Official website — French:** [neomundi.org](https://neomundi.org)
-- **Weekly AI Barometer:** [github.com/neomundi-io/NeoMundi-Weekly-Barometer](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
+- [Weekly AI Barometer, archive of all 13 cycles](https://github.com/neomundi-io/NeoMundi-Weekly-Barometer)
 - **Monthly AI Behaviour Cartography:** [github.com/neomundi-io/ai-behavior-cartography](https://github.com/neomundi-io/ai-behavior-cartography)
 - **Distributed Stations Framework:** [github.com/neomundi-io/neomundi-distributed-stations](https://github.com/neomundi-io/neomundi-distributed-stations)
 - **ControlTower demonstration:** [controltower.neomundi.io/welcome](https://controltower.neomundi.io/welcome)
