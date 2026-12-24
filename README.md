@@ -518,7 +518,7 @@ The Observatory is supported by sovereign infrastructure partners, including Inf
 
 NeoMundi is a member of the NVIDIA Inception programme.
 
-<img src="https://raw.githubusercontent.com/neomundi-io/neomundi-sandbox/main/nvidia-inception-program-badge-rgb-for-screen.png"
+<img src="logos/ecosystem/nvidia-inception-member-badge.png"
      alt="NeoMundi is a member of the NVIDIA Inception program"
      width="180">
 
