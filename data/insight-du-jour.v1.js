@@ -7,7 +7,7 @@ window.NM_INSIGHT_DU_JOUR = {
   "age_jours": 0,
   "critere_de_selection": "campagne déclarée publique ; famille comparaison_intermodele ou contraste_instruments ; |delta de Cliff| >= 0.33 et valeur-p survivant à la correction de Holm, ou n >= 15 pour un contraste ; tri par date d'observation, persistance, effectif, puis identifiant.",
   "frais": true,
-  "genere_le": "2026-12-27T18:48:58Z",
+  "genere_le": "2026-12-27T18:49:10Z",
   "genere_par": "analyst/feed.py",
   "insight": {
     "campagne": "ia-services-publics-v1",
