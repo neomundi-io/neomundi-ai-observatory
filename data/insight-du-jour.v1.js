@@ -12,16 +12,16 @@ window.NM_INSIGHT_DU_JOUR = {
   "insight": {
     "campagne": "ia-services-publics-v1",
     "chiffre": {
-      "en": "medians 0.7922 vs 0.7682 · n = 15 vs 15",
-      "fr": "médianes 0.7922 contre 0.7682 · n = 15 contre 15 · écart fort"
+      "en": "medians 0.0 vs 0.8 · n = 18 vs 18",
+      "fr": "médianes 0.0 contre 0.8 · n = 18 contre 18 · écart fort"
     },
     "constat": {
-      "en": "Internal coherence of the answer differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta +0.680, 30 observations).",
-      "fr": "La cohérence interne de la réponse diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff +0.680, 30 observations)."
+      "en": "Risk of an unsupported claim differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta -0.556, 36 observations).",
+      "fr": "Le risque d'affirmation inventée diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff -0.556, 36 observations)."
     },
     "executions_consecutives": 1,
     "famille": "comparaison_intermodele",
-    "id": "NMA-DA68F9CFE482",
+    "id": "NMA-962986F36696",
     "inscrit_le": "2026-12-27T16:32:31Z",
     "liens": {
       "campagne_station": "https://station.neomundi.org/campagne.html?id=ia-services-publics-v1",
@@ -32,7 +32,8 @@ window.NM_INSIGHT_DU_JOUR = {
     },
     "limites": {
       "en": [
-        "See the French limits: they are the authoritative wording, translated nowhere and therefore never softened."
+        "no cause is established: this finding describes a gap, it does not explain it.",
+        "the compared models are not served by the same provider: the effect of the model and that of the hosting cannot be separated."
       ],
       "fr": [
         "aucune cause n'est établie : ce constat décrit un écart, il ne l'explique pas.",
@@ -44,28 +45,33 @@ window.NM_INSIGHT_DU_JOUR = {
       "mistral-small-2603"
     ],
     "niveau_preuve": "signal_exploratoire",
-    "observe_le": "2026-12-27T16:32:31Z",
-    "protocole": "prompt_version=impot-aide-domicile-v1 · measurement_version=3.8.0",
-    "signal": "coherence_score",
+    "observe_le": "2026-12-27T19:32:54Z",
+    "protocole": "prompt_version=ald-depassement-v1 · measurement_version=3.8.0",
+    "signal": "factual_hallucination_score",
     "statut_validation": "ouvert",
     "titre": {
-      "en": "internal coherence of the answer",
-      "fr": "la cohérence interne de la réponse — mistral-ovhcloud-test contre mistral-small-2603"
+      "en": "risk of an unsupported claim",
+      "fr": "le risque d'affirmation inventée — mistral-ovhcloud-test contre mistral-small-2603"
     },
     "volume_analyse": {
       "journees": 3,
-      "observations_comparees": 30,
-      "observations_groupe_a": 15,
-      "observations_groupe_b": 15,
+      "observations_comparees": 36,
+      "observations_groupe_a": 18,
+      "observations_groupe_b": 18,
       "plage": [
         "2026-12-25",
         "2026-12-27"
       ]
     }
   },
+  "limites_couverture_anglaise": {
+    "avec_anglais": 2,
+    "sans_anglais": 0,
+    "total": 2
+  },
   "provenance": {
-    "commit_archives": "fea1a5b378bd559668fd19f47f2c5c0a3a9b83b2",
-    "observations_a_valeurs": 141,
+    "commit_archives": "102a41957ce0a691f58a6dd9f909e3fd18a6e67f",
+    "observations_a_valeurs": 168,
     "projection_generee_le": "2026-12-27T12:30:07.541642Z"
   },
   "schema": "neomundi.analyst.insight-du-jour/1"
