@@ -7,13 +7,13 @@ window.NM_INSIGHT_DU_JOUR = {
   "age_jours": 0,
   "critere_de_selection": "campagne déclarée publique ; famille comparaison_intermodele ou contraste_instruments ; |delta de Cliff| >= 0.33 et valeur-p survivant à la correction de Holm, ou n >= 15 pour un contraste ; tri par date d'observation, persistance, effectif, puis identifiant.",
   "frais": true,
-  "genere_le": "2026-12-27T18:43:47Z",
+  "genere_le": "2026-12-27T18:48:58Z",
   "genere_par": "analyst/feed.py",
   "insight": {
     "campagne": "ia-services-publics-v1",
     "chiffre": {
-      "en": "medians 0.7922 vs 0.7682 · n = None vs None",
-      "fr": "médianes 0.7922 contre 0.7682 · n = None contre None · écart fort"
+      "en": "medians 0.7922 vs 0.7682 · n = 15 vs 15",
+      "fr": "médianes 0.7922 contre 0.7682 · n = 15 contre 15 · écart fort"
     },
     "constat": {
       "en": "Internal coherence of the answer differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta +0.680, 30 observations).",
