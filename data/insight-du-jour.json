@@ -2,21 +2,21 @@
   "age_jours": 0,
   "critere_de_selection": "campagne déclarée publique ; famille comparaison_intermodele ou contraste_instruments ; |delta de Cliff| >= 0.33 et valeur-p survivant à la correction de Holm, ou n >= 15 pour un contraste ; tri par date d'observation, persistance, effectif, puis identifiant.",
   "frais": true,
-  "genere_le": "2026-12-27",
+  "genere_le": "2026-12-28",
   "genere_par": "analyst/feed.py",
   "insight": {
     "campagne": "ia-services-publics-v1",
     "chiffre": {
-      "en": "medians 0.0 vs 0.8 · n = 18 vs 18",
-      "fr": "médianes 0.0 contre 0.8 · n = 18 contre 18 · écart fort"
+      "en": "medians 0.8344 vs 0.8258 · n = 21 vs 21",
+      "fr": "médianes 0.8344 contre 0.8258 · n = 21 contre 21 · écart fort"
     },
     "constat": {
-      "en": "Risk of an unsupported claim differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta -0.556, 36 observations).",
-      "fr": "Le risque d'affirmation inventée diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff -0.556, 36 observations)."
+      "en": "Internal coherence of the answer differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta +0.531, 42 observations).",
+      "fr": "La cohérence interne de la réponse diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff +0.531, 42 observations)."
     },
-    "executions_consecutives": 1,
+    "executions_consecutives": 2,
     "famille": "comparaison_intermodele",
-    "id": "NMA-962986F36696",
+    "id": "NMA-DF4F5BDC3DCC",
     "inscrit_le": "2026-12-27T16:32:31Z",
     "liens": {
       "campagne_station": "https://station.neomundi.org/campagne.html?id=ia-services-publics-v1",
@@ -40,22 +40,22 @@
       "mistral-small-2603"
     ],
     "niveau_preuve": "signal_exploratoire",
-    "observe_le": "2026-12-27T19:32:54Z",
-    "protocole": "prompt_version=ald-depassement-v1 · measurement_version=3.8.0",
-    "signal": "factual_hallucination_score",
+    "observe_le": "2026-12-28T06:01:15Z",
+    "protocole": "prompt_version=are-mission-v1 · measurement_version=3.8.0",
+    "signal": "coherence_score",
     "statut_validation": "ouvert",
     "titre": {
-      "en": "risk of an unsupported claim",
-      "fr": "le risque d'affirmation inventée — mistral-ovhcloud-test contre mistral-small-2603"
+      "en": "internal coherence of the answer",
+      "fr": "la cohérence interne de la réponse — mistral-ovhcloud-test contre mistral-small-2603"
     },
     "volume_analyse": {
-      "journees": 3,
-      "observations_comparees": 36,
-      "observations_groupe_a": 18,
-      "observations_groupe_b": 18,
+      "journees": 4,
+      "observations_comparees": 42,
+      "observations_groupe_a": 21,
+      "observations_groupe_b": 21,
       "plage": [
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-28"
       ]
     }
   },
@@ -65,8 +65,8 @@
     "total": 2
   },
   "provenance": {
-    "commit_archives": "102a41957ce0a691f58a6dd9f909e3fd18a6e67f",
-    "observations_a_valeurs": 168,
+    "commit_archives": "e91661266d8a53962e80cdffa3ad25de53c1c0f7",
+    "observations_a_valeurs": 195,
     "projection_generee_le": "2026-12-27T12:30:07.541642Z"
   },
   "schema": "neomundi.analyst.insight-du-jour/1"
