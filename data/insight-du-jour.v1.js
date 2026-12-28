@@ -26,6 +26,7 @@ window.NM_INSIGHT_DU_JOUR = {
     "liens": {
       "campagne_station": "https://station.neomundi.org/campagne.html?id=ia-services-publics-v1",
       "donnees_sources": [
+        "https://github.com/neomundi-io/neomundi-station-public/tree/e91661266d8a53962e80cdffa3ad25de53c1c0f7/campagnes/ia-services-publics-v1",
         "https://github.com/neomundi-io/neomundi-station-public/tree/004b6ef6f14f0da0ad2b6e9d5b1fb227cd43739b/campagnes/ia-services-publics-v1",
         "https://github.com/neomundi-io/neomundi-station-public/commit/004b6ef6f14f0da0ad2b6e9d5b1fb227cd43739b"
       ]
