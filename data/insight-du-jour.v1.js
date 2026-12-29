@@ -7,26 +7,26 @@ window.NM_INSIGHT_DU_JOUR = {
   "age_jours": 0,
   "critere_de_selection": "campagne déclarée publique ; famille comparaison_intermodele ou contraste_instruments ; |delta de Cliff| >= 0.33 et valeur-p survivant à la correction de Holm, ou n >= 15 pour un contraste ; tri par date d'observation, persistance, effectif, puis identifiant.",
   "frais": true,
-  "genere_le": "2026-12-28",
+  "genere_le": "2026-12-29",
   "genere_par": "analyst/feed.py",
   "insight": {
     "campagne": "ia-services-publics-v1",
     "chiffre": {
-      "en": "medians 0.8344 vs 0.8258 · n = 21 vs 21",
-      "fr": "médianes 0.8344 contre 0.8258 · n = 21 contre 21 · écart fort"
+      "en": "medians 0.8335 vs 0.8247 · n = 33 vs 33",
+      "fr": "médianes 0.8335 contre 0.8247 · n = 33 contre 33 · écart fort"
     },
     "constat": {
-      "en": "Internal coherence of the answer differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta +0.531, 42 observations).",
-      "fr": "La cohérence interne de la réponse diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff +0.531, 42 observations)."
+      "en": "Internal coherence of the answer differs between mistral-ovhcloud-test and mistral-small-2603 under a frozen protocol and an identical instrument (Cliff's delta +0.555, 66 observations).",
+      "fr": "La cohérence interne de la réponse diffère entre mistral-ovhcloud-test et mistral-small-2603 sur un protocole gelé et un instrument identique (delta de Cliff +0.555, 66 observations)."
     },
-    "executions_consecutives": 2,
+    "executions_consecutives": 3,
     "famille": "comparaison_intermodele",
     "id": "NMA-DF4F5BDC3DCC",
     "inscrit_le": "2026-12-27T16:32:31Z",
     "liens": {
       "campagne_station": "https://station.neomundi.org/campagne.html?id=ia-services-publics-v1",
       "donnees_sources": [
-        "https://github.com/neomundi-io/neomundi-station-public/tree/e91661266d8a53962e80cdffa3ad25de53c1c0f7/campagnes/ia-services-publics-v1",
+        "https://github.com/neomundi-io/neomundi-station-public/tree/9220d61bcf26119cf492d8e3dc6ff29e7929e4f2/campagnes/ia-services-publics-v1",
         "https://github.com/neomundi-io/neomundi-station-public/tree/004b6ef6f14f0da0ad2b6e9d5b1fb227cd43739b/campagnes/ia-services-publics-v1",
         "https://github.com/neomundi-io/neomundi-station-public/commit/004b6ef6f14f0da0ad2b6e9d5b1fb227cd43739b"
       ]
@@ -46,7 +46,7 @@ window.NM_INSIGHT_DU_JOUR = {
       "mistral-small-2603"
     ],
     "niveau_preuve": "signal_exploratoire",
-    "observe_le": "2026-12-28T06:01:15Z",
+    "observe_le": "2026-12-29T06:00:54Z",
     "protocole": "prompt_version=are-mission-v1 · measurement_version=3.8.0",
     "signal": "coherence_score",
     "statut_validation": "ouvert",
@@ -55,13 +55,13 @@ window.NM_INSIGHT_DU_JOUR = {
       "fr": "la cohérence interne de la réponse — mistral-ovhcloud-test contre mistral-small-2603"
     },
     "volume_analyse": {
-      "journees": 4,
-      "observations_comparees": 42,
-      "observations_groupe_a": 21,
-      "observations_groupe_b": 21,
+      "journees": 5,
+      "observations_comparees": 66,
+      "observations_groupe_a": 33,
+      "observations_groupe_b": 33,
       "plage": [
         "2026-12-25",
-        "2026-12-28"
+        "2026-12-29"
       ]
     }
   },
@@ -71,9 +71,9 @@ window.NM_INSIGHT_DU_JOUR = {
     "total": 2
   },
   "provenance": {
-    "commit_archives": "e91661266d8a53962e80cdffa3ad25de53c1c0f7",
-    "observations_a_valeurs": 195,
-    "projection_generee_le": "2026-12-27T12:30:07.541642Z"
+    "commit_archives": "9220d61bcf26119cf492d8e3dc6ff29e7929e4f2",
+    "observations_a_valeurs": 303,
+    "projection_generee_le": "2026-12-28T12:30:08.133896Z"
   },
   "schema": "neomundi.analyst.insight-du-jour/1"
 };
