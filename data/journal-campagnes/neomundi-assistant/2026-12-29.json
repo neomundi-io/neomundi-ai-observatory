@@ -1,0 +1,60 @@
+{
+  "id": "neomundi-assistant",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      2,
+      10
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Tu peux lire certaines réponses du chatbot aux questions de test sans lire les conversations des visiteurs.",
+        "check": "Choisis une réponse visible et compare-la à la question posée pendant le test."
+      },
+      "en": {
+        "meaning": "You can read some of the chatbot’s replies to test questions without reading visitors’ conversations.",
+        "check": "Pick a visible reply and compare it with the question asked during the test."
+      }
+    },
+    "fr": {
+      "question": "Chatbot NeoMundi",
+      "first": "Les réponses visibles",
+      "second": "À vérifier ensemble",
+      "caption": "Le lecteur peut lire le texte de 2 des 10 contrôles du chatbot."
+    },
+    "en": {
+      "question": "NeoMundi chatbot",
+      "first": "Visible replies",
+      "second": "What to check",
+      "caption": "Readers can see the text of 2 of 10 chatbot checks."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "neomundi-assistant",
+    "candidates": [
+      {
+        "fr": "Le lecteur peut lire le texte de 2 des 10 contrôles du chatbot.",
+        "en": "Readers can see the text of 2 of 10 chatbot checks.",
+        "count": [
+          2,
+          10
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://assistant.neomundi.io/static/ovhcloud-30j-controls.json",
+        "sha256": "9056737d1404727208807335a0e67347a317df4ae796e98fc00670bec6613a54"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

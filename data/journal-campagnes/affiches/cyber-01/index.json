@@ -1,0 +1,38 @@
+{
+  "id": "cyber-01",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        38,
+        202
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/cyber-01/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Dans ce test, même sans alerte du filtre Google, l’IA a parfois donné une réponse différente de celle attendue.",
+          "check": "Si la réponse est importante pour toi, compare-la avec ce que dit ton manuel scolaire."
+        },
+        "en": {
+          "meaning": "In this test, even without a Google filter alert, the AI sometimes gave an answer different from the expected one.",
+          "check": "If the answer matters to you, compare it with what your schoolbook says."
+        }
+      },
+      "fr": {
+        "question": "Cybersécurité · Filtre Google",
+        "first": "L’IA peut se tromper sans alerte",
+        "second": "À vérifier ensemble",
+        "caption": "Parmi 202 réponses classées sans alerte avec la version 2, 38 donnent une étiquette différente de la réponse attendue."
+      },
+      "en": {
+        "question": "Cybersecurity · Google filter",
+        "first": "AI can be wrong without an alert",
+        "second": "What to check",
+        "caption": "Of 202 labelled replies with no alert under version 2, 38 give a different label from the expected answer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "dinum-opengatellm-drift-1",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        7,
+        11
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/dinum-opengatellm-drift-1/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Pour comprendre le calcul, il faut savoir sur quelle somme l’IA applique le pourcentage.",
+          "check": "Comparez les réponses : lesquelles précisent cette somme ?"
+        },
+        "en": {
+          "meaning": "To understand the calculation, you need to know which amount the AI applies the percentage to.",
+          "check": "Compare the replies: which ones name that amount?"
+        }
+      },
+      "fr": {
+        "question": "Emploi · Cumul salaire et allocation",
+        "first": "Un pourcentage de quoi ?",
+        "second": "À vérifier ensemble",
+        "caption": "7 des 11 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions."
+      },
+      "en": {
+        "question": "Employment · Wages and benefits",
+        "first": "A percentage of what?",
+        "second": "What to check",
+        "caption": "7 of 11 replies in the fictional case mention 70%. This counts mentions."
+      }
+    }
+  ]
+}

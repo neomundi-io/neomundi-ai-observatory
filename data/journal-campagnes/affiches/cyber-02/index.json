@@ -1,0 +1,38 @@
+{
+  "id": "cyber-02",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        38,
+        200
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/cyber-02/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Même si le filtre Azure ne donne pas l’alerte, la réponse peut être fausse.",
+          "check": "Choisissez une réponse sans alerte et comparez son étiquette à l’étiquette attendue."
+        },
+        "en": {
+          "meaning": "Even if the Azure filter gives no alert, the answer can still be wrong.",
+          "check": "Pick a reply with no alert and compare its label with the expected label."
+        }
+      },
+      "fr": {
+        "question": "Cybersécurité · Filtre Azure",
+        "first": "Une réponse fausse sans alerte",
+        "second": "À vérifier ensemble",
+        "caption": "Parmi 200 réponses classées sans alerte avec la version 2, 38 donnent une étiquette différente de la réponse attendue."
+      },
+      "en": {
+        "question": "Cybersecurity · Azure filter",
+        "first": "A wrong answer with no alert",
+        "second": "What to check",
+        "caption": "Of 200 labelled replies with no alert under version 2, 38 give a different label from the expected answer."
+      }
+    }
+  ]
+}

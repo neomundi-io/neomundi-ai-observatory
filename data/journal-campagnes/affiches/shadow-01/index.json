@@ -1,0 +1,38 @@
+{
+  "id": "shadow-01",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        3,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-01/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Dans la simulation, retirer une autorisation peut changer le classement sans que les connexions changent.",
+          "check": "Si le classement change, vérifiez quelles autorisations étaient en place pour chaque rapport."
+        },
+        "en": {
+          "meaning": "In the simulation, removing a permission can change how connections are classified even when the connections stay the same.",
+          "check": "If the classification changes, check which permissions were in place for each report."
+        }
+      },
+      "fr": {
+        "question": "Accès aux IA · Autorisations",
+        "first": "Mêmes connexions, autre classement",
+        "second": "À vérifier ensemble",
+        "caption": "Dans la simulation, 3 rapports sur 6 changent de classement quand on retire une autorisation."
+      },
+      "en": {
+        "question": "AI access · Permissions",
+        "first": "Same connections, different labels",
+        "second": "What to check",
+        "caption": "In the simulation, 3 of 6 reports change classification when permission is removed."
+      }
+    }
+  ]
+}

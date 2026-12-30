@@ -1,0 +1,38 @@
+{
+  "id": "neomundi-assistant",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        2,
+        10
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Tu peux lire certaines réponses du chatbot aux questions de test sans lire les conversations des visiteurs.",
+          "check": "Choisis une réponse visible et compare-la à la question posée pendant le test."
+        },
+        "en": {
+          "meaning": "You can read some of the chatbot’s replies to test questions without reading visitors’ conversations.",
+          "check": "Pick a visible reply and compare it with the question asked during the test."
+        }
+      },
+      "fr": {
+        "question": "Chatbot NeoMundi",
+        "first": "Les réponses visibles",
+        "second": "À vérifier ensemble",
+        "caption": "Le lecteur peut lire le texte de 2 des 10 contrôles du chatbot."
+      },
+      "en": {
+        "question": "NeoMundi chatbot",
+        "first": "Visible replies",
+        "second": "What to check",
+        "caption": "Readers can see the text of 2 of 10 chatbot checks."
+      }
+    }
+  ]
+}

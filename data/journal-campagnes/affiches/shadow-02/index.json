@@ -1,0 +1,38 @@
+{
+  "id": "shadow-02",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        1,
+        2
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-02/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Le nom d’un site peut indiquer quel service d’IA a été contacté sans qu’on lise les messages.",
+          "check": "Avec un adulte, compare les noms des sites contactés à la liste des sites autorisés pour le test."
+        },
+        "en": {
+          "meaning": "A website’s name can tell us which AI service was contacted without anyone reading the messages.",
+          "check": "With an adult, compare the names of the sites contacted with the list of sites allowed for the test."
+        }
+      },
+      "fr": {
+        "question": "Accès aux IA · Connexions",
+        "first": "Une adresse d’IA hors liste",
+        "second": "À vérifier ensemble",
+        "caption": "1 des 2 domaines d’IA observés sont hors de la liste autorisée pour le test."
+      },
+      "en": {
+        "question": "AI access · Connections",
+        "first": "An AI address not on the list",
+        "second": "What to check",
+        "caption": "1 of 2 observed AI domains are outside the test’s allowlist."
+      }
+    }
+  ]
+}

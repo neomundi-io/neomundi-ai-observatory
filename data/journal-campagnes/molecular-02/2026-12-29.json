@@ -1,0 +1,54 @@
+{
+  "id": "molecular-02",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/molecular-02/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Dans cet essai, changer la température n’a pas changé les résultats, mais ce réglage pourrait compter dans d’autres essais.",
+        "check": "Comparez les fichiers ligne par ligne : avoir le même nombre de lignes ne suffit pas pour dire qu’ils sont identiques."
+      },
+      "en": {
+        "meaning": "In this test, changing the temperature didn’t change the results, but this setting might matter in other tests.",
+        "check": "Compare the files row by row: having the same number of rows doesn’t mean the files are identical."
+      }
+    },
+    "fr": {
+      "question": "IA moléculaire · Refaire une expérience",
+      "first": "Deux températures, même fichier",
+      "second": "À vérifier ensemble",
+      "caption": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46."
+    },
+    "en": {
+      "question": "Molecular AI · Repeating a test",
+      "first": "Two temperatures, same file",
+      "second": "What to check",
+      "caption": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "molecular-02",
+    "candidates": [
+      {
+        "fr": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46.",
+        "en": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46.",
+        "count": null
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/molecular-02/resultats.json",
+        "sha256": "45c5af2b744c4bf3dfdf635e5f984e0231965d8151f3b45ea07d65f3296e0f60"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

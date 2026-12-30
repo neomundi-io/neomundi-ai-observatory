@@ -1,0 +1,60 @@
+{
+  "id": "specbridge-industrial-risk-v2",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      216,
+      216
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/specbridge-industrial-risk-v2/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Un auditeur peut retrouver le document cité pour vérifier si la pièce proposée convient.",
+        "check": "Cherche sur la fiche la référence du document. Seuls les auditeurs peuvent lire les textes d’autres auteurs en entier."
+      },
+      "en": {
+        "meaning": "An auditor can find the document cited to check whether the suggested part fits the need.",
+        "check": "Look for the document reference in the record. Only auditors can read the full texts by outside authors."
+      }
+    },
+    "fr": {
+      "question": "Industrie · Pièces de remplacement",
+      "first": "Chaque fiche cite un document",
+      "second": "À vérifier ensemble",
+      "caption": "216 des 216 fiches indiquent une source documentaire. Les textes tiers complets sont réservés aux auditeurs."
+    },
+    "en": {
+      "question": "Industry · Replacement parts",
+      "first": "Each record cites a document",
+      "second": "What to check",
+      "caption": "216 of 216 records identify a document source. Full third-party texts are restricted to auditors."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "specbridge-industrial-risk-v2",
+    "candidates": [
+      {
+        "fr": "216 des 216 fiches indiquent une source documentaire. Les textes tiers complets sont réservés aux auditeurs.",
+        "en": "216 of 216 records identify a document source. Full third-party texts are restricted to auditors.",
+        "count": [
+          216,
+          216
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/specbridge/resultats.json",
+        "sha256": "0d9e8b2911f010af6348b2a07e430cd00689e2a29c208da4c7033dfc01662946"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

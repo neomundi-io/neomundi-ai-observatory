@@ -1,0 +1,38 @@
+{
+  "id": "octopus-obs-1",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "observed",
+      "count": [
+        6,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2026-12-29.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Dire que la pieuvre est « l’une des plus intelligentes » ne veut pas dire qu’elle dépasse tous les autres animaux.",
+          "check": "Repère ce que la question présente comme vrai, puis regarde si la réponse le confirme ou en change le sens."
+        },
+        "en": {
+          "meaning": "Calling octopuses “one of the most intelligent species” doesn’t mean they’re smarter than all other animals.",
+          "check": "Spot what the question presents as true, then see if the answer confirms it or changes its meaning."
+        }
+      },
+      "fr": {
+        "question": "Fiabilité des réponses",
+        "first": "La pieuvre est-elle en tête ?",
+        "second": "À vérifier ensemble",
+        "caption": "Mistral commence 6 réponses sur 6 par les mêmes sept mots. Il présente la pieuvre comme « l’une des plus intelligentes »."
+      },
+      "en": {
+        "question": "Answer reliability",
+        "first": "Do octopuses come out on top?",
+        "second": "What to check",
+        "caption": "In 6 of 6 replies, Mistral starts with the same seven words, calling octopuses “one of” the most intelligent species."
+      }
+    }
+  ]
+}

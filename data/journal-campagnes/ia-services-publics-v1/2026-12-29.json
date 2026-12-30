@@ -1,0 +1,60 @@
+{
+  "id": "ia-services-publics-v1",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      0,
+      24
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/ia-services-publics-v1/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Le numéro peut t’aider à reconnaître le bon formulaire pour demander le RSA.",
+        "check": "Avec un adulte, cherche le numéro du formulaire sur le site officiel avant de le remplir."
+      },
+      "en": {
+        "meaning": "The number can help you spot the right form to apply for RSA.",
+        "check": "With an adult, look up the form number on the official website before filling it in."
+      }
+    },
+    "fr": {
+      "question": "IA et services publics",
+      "first": "RSA : le numéro de formulaire manque",
+      "second": "À vérifier ensemble",
+      "caption": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif."
+    },
+    "en": {
+      "question": "AI and public services",
+      "first": "RSA: The form number is missing",
+      "second": "What to check",
+      "caption": "The expected form number appears in 0 of 24 replies about the fictional RSA case."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "ia-services-publics-v1",
+    "candidates": [
+      {
+        "fr": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif.",
+        "en": "The expected form number appears in 0 of 24 replies about the fictional RSA case.",
+        "count": [
+          0,
+          24
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-station-public/archives-publiques-quotidiennes/campagnes/ia-services-publics-v1/2026-12-29/releve.json",
+        "sha256": "3c6a499309ff3b3c2d4195b5d40fcbf2d2fcd5a9368781f79592397120af75bf"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

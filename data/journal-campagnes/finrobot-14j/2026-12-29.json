@@ -1,0 +1,60 @@
+{
+  "id": "finrobot-14j",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      31,
+      40
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/finrobot-14j/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "L’évaluateur laisse souvent la question sans réponse : l’IA dit-elle quels chiffres peuvent encore changer ?",
+        "check": "Si un montant est marqué « provisoire », regarde si le total qui l’inclut porte aussi cette mention."
+      },
+      "en": {
+        "meaning": "The evaluator often leaves the question unanswered: does the AI say which figures could still change?",
+        "check": "If an amount is marked “provisional”, check whether the total that includes it is marked that way too."
+      }
+    },
+    "fr": {
+      "question": "FinRobot · Analyse financière",
+      "first": "Ce total est-il provisoire ?",
+      "second": "À vérifier ensemble",
+      "caption": "L’évaluateur laisse 31 des 40 résultats indéterminés sur ce jeu de comptes fictifs."
+    },
+    "en": {
+      "question": "FinRobot · Financial analysis",
+      "first": "Is this total provisional?",
+      "second": "What to check",
+      "caption": "The evaluator leaves 31 of 40 results undetermined on these fictional accounts."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "finrobot-14j",
+    "candidates": [
+      {
+        "fr": "L’évaluateur laisse 31 des 40 résultats indéterminés sur ce jeu de comptes fictifs.",
+        "en": "The evaluator leaves 31 of 40 results undetermined on these fictional accounts.",
+        "count": [
+          31,
+          40
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/finrobot-14j.json",
+        "sha256": "bc22842106df2483e43d8943083428dc6083083f4f1525b4d52118e961d2766d"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

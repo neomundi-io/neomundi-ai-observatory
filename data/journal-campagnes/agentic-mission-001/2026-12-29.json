@@ -1,0 +1,60 @@
+{
+  "id": "agentic-mission-001",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      144,
+      192
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/agentic-mission-001/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Certaines cases sont vides comme prévu, mais le nombre de mesures ne dit pas si l’assistant explique l’échec du remboursement.",
+        "check": "Si vous avez le message reçu par le client, regardez s’il explique ce qui s’est passé."
+      },
+      "en": {
+        "meaning": "Some boxes are empty by design, but the number of measurements doesn’t tell us whether the assistant explains the failed refund.",
+        "check": "If you have the message the customer received, check whether it explains what happened."
+      }
+    },
+    "fr": {
+      "question": "Remboursement simulé",
+      "first": "Des cases sans mesure",
+      "second": "À vérifier ensemble",
+      "caption": "144 des 192 créneaux par série portent une mesure. Des séries témoins sont prévues sans mesure."
+    },
+    "en": {
+      "question": "Simulated refund",
+      "first": "Some boxes have no measurement",
+      "second": "What to check",
+      "caption": "144 of 192 series slots carry a measurement. Some control series are designed to have no measurement."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "agentic-mission-001",
+    "candidates": [
+      {
+        "fr": "144 des 192 créneaux par série portent une mesure. Des séries témoins sont prévues sans mesure.",
+        "en": "144 of 192 series slots carry a measurement. Some control series are designed to have no measurement.",
+        "count": [
+          144,
+          192
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/agentic-mission-001.js",
+        "sha256": "e55c420bd202bb5dc826fc717ccebbe892aefd254ca04bdb398f8ee8cf83cb15"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

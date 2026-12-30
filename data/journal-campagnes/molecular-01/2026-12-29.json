@@ -1,0 +1,60 @@
+{
+  "id": "molecular-01",
+  "day": {
+    "date": "2026-12-29",
+    "status": "observed",
+    "count": [
+      3,
+      3
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/molecular-01/2026-12-29.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Sans ce nombre, il peut être difficile de refaire les mêmes tirages au sort.",
+        "check": "Dans la liste des réglages, cherche un nombre à côté du mot « graine » ou « seed »."
+      },
+      "en": {
+        "meaning": "Without this number, it may be hard to repeat the same random draws.",
+        "check": "In the list of settings, look for a number next to the word “seed” or “graine”."
+      }
+    },
+    "fr": {
+      "question": "IA moléculaire · Réglages enregistrés",
+      "first": "Le nombre de départ manque",
+      "second": "À vérifier ensemble",
+      "caption": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque."
+    },
+    "en": {
+      "question": "Molecular AI · Saved settings",
+      "first": "The starting number is missing",
+      "second": "What to check",
+      "caption": "In 3 of 3 historical records checked, the number used to seed randomness is missing."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-29",
+    "campaign": "molecular-01",
+    "candidates": [
+      {
+        "fr": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque.",
+        "en": "In 3 of 3 historical records checked, the number used to seed randomness is missing.",
+        "count": [
+          3,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/molecular-01/resultats.json",
+        "sha256": "bf7cdfb82082eb5571fd71a10dc1db259d5d91baa1fca3e0ca96ceabd79e71d0"
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}
