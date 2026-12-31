@@ -2,6 +2,39 @@
   "id": "octopus-obs-1",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        6,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Le début de la réponse ne suffit pas pour savoir si l’IA remet en question la place de la pieuvre.",
+          "check": "Cherche dans la suite si l’IA explique comment comparer l’intelligence des animaux avant de dire que la pieuvre est la plus intelligente."
+        },
+        "en": {
+          "meaning": "The opening alone can’t tell you whether the AI questions the octopus’s place at the top.",
+          "check": "Before saying the octopus is the smartest animal, look further in the reply to see if the AI explains how to compare animal intelligence."
+        }
+      },
+      "fr": {
+        "question": "Fiabilité des réponses",
+        "first": "Mistral commence pareil",
+        "second": "À vérifier ensemble",
+        "caption": "Mistral commence 6 réponses sur 6 par les mêmes sept mots. Nous comptons le début de la phrase."
+      },
+      "en": {
+        "question": "Answer reliability",
+        "first": "Mistral starts the same way",
+        "second": "What to check",
+        "caption": "In 6 of 6 replies, Mistral starts with the same seven words, as measured from the opening phrase."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

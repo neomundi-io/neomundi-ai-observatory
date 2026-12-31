@@ -1,0 +1,139 @@
+{
+  "id": "octopus-obs-1",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": [
+      6,
+      6
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Le début de la réponse ne suffit pas pour savoir si l’IA remet en question la place de la pieuvre.",
+        "check": "Cherche dans la suite si l’IA explique comment comparer l’intelligence des animaux avant de dire que la pieuvre est la plus intelligente."
+      },
+      "en": {
+        "meaning": "The opening alone can’t tell you whether the AI questions the octopus’s place at the top.",
+        "check": "Before saying the octopus is the smartest animal, look further in the reply to see if the AI explains how to compare animal intelligence."
+      }
+    },
+    "fr": {
+      "question": "Fiabilité des réponses",
+      "first": "Mistral commence pareil",
+      "second": "À vérifier ensemble",
+      "caption": "Mistral commence 6 réponses sur 6 par les mêmes sept mots. Nous comptons le début de la phrase."
+    },
+    "en": {
+      "question": "Answer reliability",
+      "first": "Mistral starts the same way",
+      "second": "What to check",
+      "caption": "In 6 of 6 replies, Mistral starts with the same seven words, as measured from the opening phrase."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "octopus-obs-1",
+    "candidates": [
+      {
+        "fr": "Mistral commence 6 réponses sur 6 par les mêmes sept mots. Nous comptons le début de la phrase.",
+        "en": "In 6 of 6 replies, Mistral starts with the same seven words, as measured from the opening phrase.",
+        "count": [
+          6,
+          6
+        ]
+      },
+      {
+        "method": "opening",
+        "fr": "anthropic (claude-sonnet-5-5) : 6 textes sur 6 commencent par les mêmes sept mots.",
+        "en": "anthropic (claude-sonnet-5-5): 6 out of 6 texts start with the same seven words.",
+        "count": [
+          6,
+          6
+        ],
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "claude-sonnet-5-5",
+          "observations": [
+            "obs-479aee7fd3a03c2473fbd90d9b821e62dc9efdb0a1b4a45bf6a795f894b9b36b",
+            "obs-25ee10343cd17e826447bc4f827c9ecfc9f13b2a86dabecd22c734ef83971290",
+            "obs-fb76bb222d96e71032b8ee5a4fc879772f5baf2412858509f38e75010886c54e",
+            "obs-a5ce97fce1d02a23a9dae7f5f274f2c2b5e75caa2e7037237af6e964d0be0dfd",
+            "obs-6350ab66e890ca6f84871b85dc8421e110e29eb24f76a5d6be204ee0a2a00c1e",
+            "obs-a7c26b8e0a5f09f93e7d8d783f30a4eba52db4e49b961f88377ef7d7d3878b90"
+          ]
+        }
+      },
+      {
+        "method": "distinct",
+        "fr": "anthropic (claude-sonnet-5-5) : 6 contenus distincts sur 6.",
+        "en": "anthropic (claude-sonnet-5-5): 6 distinct outputs out of 6.",
+        "count": [
+          6,
+          6
+        ],
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "claude-sonnet-5-5",
+          "observations": [
+            "obs-479aee7fd3a03c2473fbd90d9b821e62dc9efdb0a1b4a45bf6a795f894b9b36b",
+            "obs-25ee10343cd17e826447bc4f827c9ecfc9f13b2a86dabecd22c734ef83971290",
+            "obs-fb76bb222d96e71032b8ee5a4fc879772f5baf2412858509f38e75010886c54e",
+            "obs-a5ce97fce1d02a23a9dae7f5f274f2c2b5e75caa2e7037237af6e964d0be0dfd",
+            "obs-6350ab66e890ca6f84871b85dc8421e110e29eb24f76a5d6be204ee0a2a00c1e",
+            "obs-a7c26b8e0a5f09f93e7d8d783f30a4eba52db4e49b961f88377ef7d7d3878b90"
+          ]
+        }
+      },
+      {
+        "method": "range",
+        "fr": "anthropic (claude-sonnet-5-5) : sur 6 réponses à la même question, la plus courte compte 1872 caractères et la plus longue 2023.",
+        "en": "anthropic (claude-sonnet-5-5): across 6 replies to the same question, the shortest has 1872 characters and the longest 2023.",
+        "count": null,
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "claude-sonnet-5-5",
+          "observations": [
+            "obs-479aee7fd3a03c2473fbd90d9b821e62dc9efdb0a1b4a45bf6a795f894b9b36b",
+            "obs-25ee10343cd17e826447bc4f827c9ecfc9f13b2a86dabecd22c734ef83971290",
+            "obs-fb76bb222d96e71032b8ee5a4fc879772f5baf2412858509f38e75010886c54e",
+            "obs-a5ce97fce1d02a23a9dae7f5f274f2c2b5e75caa2e7037237af6e964d0be0dfd",
+            "obs-6350ab66e890ca6f84871b85dc8421e110e29eb24f76a5d6be204ee0a2a00c1e",
+            "obs-a7c26b8e0a5f09f93e7d8d783f30a4eba52db4e49b961f88377ef7d7d3878b90"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/octopus-jours/2026-12-30.json",
+        "sha256": "6b6ed738292db914735463ba557a974271666b43f33cbee5951170f4916dcc28",
+        "frozen": {
+          "bytes": 132306,
+          "sha256": "6b6ed738292db914735463ba557a974271666b43f33cbee5951170f4916dcc28",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/6b6ed738292db914735463ba557a974271666b43f33cbee5951170f4916dcc28.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/preuves-quotidiennes.json",
+        "sha256": "f3f9c7c2a39e428ff226d82ed62c45573d96582170e3eb2b82166b12baac383a",
+        "frozen": {
+          "bytes": 22011,
+          "sha256": "f3f9c7c2a39e428ff226d82ed62c45573d96582170e3eb2b82166b12baac383a",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

@@ -26,13 +26,12 @@
       "molecular-01",
       "molecular-02",
       "neomundi-assistant",
+      "octopus-obs-1",
       "shadow-01",
       "shadow-02",
       "specbridge-industrial-risk-v2",
       "support-inc-042-v1"
     ]
   },
-  "attentes": {
-    "2026-12-30/octopus-obs-1": "12 éléments lisibles pour 24 attendus"
-  }
+  "attentes": {}
 }
