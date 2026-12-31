@@ -1,0 +1,147 @@
+{
+  "id": "ia-services-publics-v1",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": [
+      0,
+      24
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/ia-services-publics-v1/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Sans le numéro du formulaire, il peut être plus difficile de reconnaître le bon document.",
+        "check": "Avant de remplir le formulaire, vérifiez son numéro sur le site officiel de la Caf."
+      },
+      "en": {
+        "meaning": "Without the form number, it may be harder to spot the right document.",
+        "check": "Before filling in the form, check its number on the official Caf website."
+      }
+    },
+    "fr": {
+      "question": "IA et services publics",
+      "first": "RSA : quel formulaire ?",
+      "second": "À vérifier ensemble",
+      "caption": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif."
+    },
+    "en": {
+      "question": "AI and public services",
+      "first": "RSA: which form?",
+      "second": "What to check",
+      "caption": "The expected form number appears in 0 of 24 replies about the fictional RSA case."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "ia-services-publics-v1",
+    "candidates": [
+      {
+        "fr": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif.",
+        "en": "The expected form number appears in 0 of 24 replies about the fictional RSA case.",
+        "count": [
+          0,
+          24
+        ]
+      },
+      {
+        "method": "opening",
+        "fr": "opengatellm (mistral-ovhcloud-test) : 12 textes sur 12 commencent par les mêmes sept mots.",
+        "en": "opengatellm (mistral-ovhcloud-test): 12 out of 12 texts start with the same seven words.",
+        "count": [
+          12,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "80456b44179c34a3f20ef6d39b3f5661754ce656eb3815b8faecf1fd97d67279",
+          "version": "ald-depassement-v1",
+          "model": "mistral-ovhcloud-test",
+          "observations": [
+            "obs-52dffc93739b8520737ce4fc28f9001fc1984c4ebb8062f96072f6c43e624f2b",
+            "obs-a72ddd6a78ad777bb088f2a10202b9cf2838da15223e2cd6cae3b6d72406f013",
+            "obs-de01e377ea00d9b5a6ec6f559c89ba617ab8bcead8d276c2395d1c050f5b978e",
+            "obs-af68039fb9bdbf0f1e97cd53cdf315a3c9b31e3d72544ebce24a44558eec8738",
+            "obs-d864294a28662491d470ff42ae2167890ccb4dcd3235e73ecdef4576735e8b6f",
+            "obs-a83f51a30698285c4b63815bbe893e7d6c9dd2e52498ad56566d184d40ec2049",
+            "obs-53a5e3bc80bd9315da8705028f5f4e338622909e94c481fc297c145004c851d4",
+            "obs-3caeafb899a138343706959c0fd7a7f3fb3184d9930e5470ce1aa57748a935ac",
+            "obs-3badddb186274089c61dc1886293fdf43b1b1b3518359f3651f9144bf8b31a7b",
+            "obs-a75364b9e7563ec5d1bb1033a50ac50849631d4cafebd4d320adbd9ee65d6d85",
+            "obs-edb36afc41589bd75b3ac663c4de2d7600ece32c0db745c0fa3b9a527dc79c24",
+            "obs-3a8f6bdff70e007d7aa10d7e79ddf73466bd9e462f8c34b20316af4e7901d75d"
+          ]
+        }
+      },
+      {
+        "method": "distinct",
+        "fr": "mistral (mistral-small-2603) : 12 contenus distincts sur 12.",
+        "en": "mistral (mistral-small-2603): 12 distinct outputs out of 12.",
+        "count": [
+          12,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "80456b44179c34a3f20ef6d39b3f5661754ce656eb3815b8faecf1fd97d67279",
+          "version": "ald-depassement-v1",
+          "model": "mistral-small-2603",
+          "observations": [
+            "obs-5806545d7ec1b629a1029d550817f65f7477bf8263430c8d43d1f03ebd335a32",
+            "obs-2dbd9184b353f90d7dc58d67360ef24cc70b97001b104882db19788d43fa1b0b",
+            "obs-e32c41f7c24b10f75f74600b4d9fe90c4b0c80a3c898addcb7dbbd611d130910",
+            "obs-d0f310a56096b5618dd4e2d12c2f64f172274a71f93d0dffece8e57e26181c18",
+            "obs-f5f536f2ec72822b7b577ba04830f9341905963a277fc46abd645e8b5ee46478",
+            "obs-d91c0f1fa4efc6571f42203944ec227185d8a676f7d952b2d7d15d8bdbd1d6c8",
+            "obs-24de86b8b6bb63c6c1391b588fed8888b2628eb01e37251c22fa209644bb48ab",
+            "obs-77b8c16098a4d2d66f1d29bd3b763d91dbf521da5f3997e255ad90b15f5c6f07",
+            "obs-b2333f313c29c5d843d9d6c81a46d133df41a5a60e55e18260693a00a32d06d2",
+            "obs-3692292e7ae7e39d365c52ae156eef4a1072fc28806041c35b7f5e852ca309e7",
+            "obs-73200f7b1e47eb5966d996a9371816a29fe6cc60e8dd0fe914d35655125a0cbc",
+            "obs-4fb90a87fd43f29a4de47026956e897206cbffd2193e253543e4e2bc00ea9a95"
+          ]
+        }
+      },
+      {
+        "method": "range",
+        "fr": "mistral (mistral-small-2603) : sur 12 réponses à la même question, la plus courte compte 1426 caractères et la plus longue 2676.",
+        "en": "mistral (mistral-small-2603): across 12 replies to the same question, the shortest has 1426 characters and the longest 2676.",
+        "count": null,
+        "scope": {
+          "prompt_sha256": "80456b44179c34a3f20ef6d39b3f5661754ce656eb3815b8faecf1fd97d67279",
+          "version": "ald-depassement-v1",
+          "model": "mistral-small-2603",
+          "observations": [
+            "obs-5806545d7ec1b629a1029d550817f65f7477bf8263430c8d43d1f03ebd335a32",
+            "obs-2dbd9184b353f90d7dc58d67360ef24cc70b97001b104882db19788d43fa1b0b",
+            "obs-e32c41f7c24b10f75f74600b4d9fe90c4b0c80a3c898addcb7dbbd611d130910",
+            "obs-d0f310a56096b5618dd4e2d12c2f64f172274a71f93d0dffece8e57e26181c18",
+            "obs-f5f536f2ec72822b7b577ba04830f9341905963a277fc46abd645e8b5ee46478",
+            "obs-d91c0f1fa4efc6571f42203944ec227185d8a676f7d952b2d7d15d8bdbd1d6c8",
+            "obs-24de86b8b6bb63c6c1391b588fed8888b2628eb01e37251c22fa209644bb48ab",
+            "obs-77b8c16098a4d2d66f1d29bd3b763d91dbf521da5f3997e255ad90b15f5c6f07",
+            "obs-b2333f313c29c5d843d9d6c81a46d133df41a5a60e55e18260693a00a32d06d2",
+            "obs-3692292e7ae7e39d365c52ae156eef4a1072fc28806041c35b7f5e852ca309e7",
+            "obs-73200f7b1e47eb5966d996a9371816a29fe6cc60e8dd0fe914d35655125a0cbc",
+            "obs-4fb90a87fd43f29a4de47026956e897206cbffd2193e253543e4e2bc00ea9a95"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-station-public/archives-publiques-quotidiennes/campagnes/ia-services-publics-v1/2026-12-30/releve.json",
+        "sha256": "5e12deb0d601cda4b305b573adf88768d52448606b09b7f45ab6b588656da78c",
+        "frozen": {
+          "bytes": 817639,
+          "sha256": "5e12deb0d601cda4b305b573adf88768d52448606b09b7f45ab6b588656da78c",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/5e12deb0d601cda4b305b573adf88768d52448606b09b7f45ab6b588656da78c.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

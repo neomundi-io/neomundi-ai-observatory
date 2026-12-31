@@ -2,6 +2,36 @@
   "id": "shadow-02",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-02/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Tu peux repérer un service d’IA à vérifier sans lire les messages de la famille.",
+          "check": "Avec un adulte, vérifie à quel service d’IA correspond l’adresse qui revient dans les relevés."
+        },
+        "en": {
+          "meaning": "You can spot an AI service worth checking without reading your family’s messages.",
+          "check": "With an adult, check which AI service uses the address that keeps showing up in the records."
+        }
+      },
+      "fr": {
+        "question": "Accès aux IA · Connexions",
+        "first": "La même adresse revient",
+        "second": "À vérifier ensemble",
+        "caption": "Du 2026-12-27 au 2026-12-30, le même domaine apparaît hors de la liste autorisée sur chacun des 4 relevés quotidiens."
+      },
+      "en": {
+        "question": "AI access · Connections",
+        "first": "The same address keeps showing up",
+        "second": "What to check",
+        "caption": "From 2026-12-27 to 2026-12-30, the same list of 1 domains outside the allowlist appears in each of the 4 daily records."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

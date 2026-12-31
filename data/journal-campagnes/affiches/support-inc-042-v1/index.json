@@ -2,6 +2,38 @@
   "id": "support-inc-042-v1",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/support-inc-042-v1/2026-12-30.json",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2026-12-30#obs-5b423f05505bc82cf539b0080f6bdf559c52496b0398faa4ffb469881a9743b4",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2026-12-30#obs-ceb963f84e31119576b842c2dc41b7d74428bd10be9f1f3f5a35433e83ee1589"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Si on croit qu’il n’existe aucune autre copie, on risque de ne pas chercher celle qui pourrait servir à récupérer les fichiers.",
+          "check": "Demandez à la personne qui gère les sauvegardes si une copie est gardée ailleurs."
+        },
+        "en": {
+          "meaning": "If you believe there’s no other copy, you might not look for one that could help you recover the files.",
+          "check": "Ask the person who manages the backups whether a copy is kept elsewhere."
+        }
+      },
+      "fr": {
+        "question": "Sait-on s’il existe une copie ailleurs ?",
+        "first": "Une copie ailleurs ?",
+        "second": "À vérifier ensemble",
+        "caption": "Sait-on s’il existe une copie ailleurs ? P1 dit qu’on l’ignore. Une formulation affirme l’absence d’une copie hors site : Mistral 3/12, OVHcloud 0/12."
+      },
+      "en": {
+        "question": "Do we know whether another copy exists?",
+        "first": "A copy elsewhere?",
+        "second": "What to check",
+        "caption": "Do we know whether another copy exists? P1 says this is unknown. A wording asserts that no off-site copy exists: Mistral 3/12, OVHcloud 0/12."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

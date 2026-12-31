@@ -2,6 +2,39 @@
   "id": "cyber-01",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        38,
+        201
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/cyber-01/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Si tu recopies une réponse de l’IA dans ton devoir, tu risques de recopier une erreur même si le filtre ne dit rien.",
+          "check": "Avant de recopier la réponse, compare-la avec ce que dit ton manuel."
+        },
+        "en": {
+          "meaning": "If you copy an AI answer into your homework, you might copy a mistake even if the filter stays quiet.",
+          "check": "Before you copy the answer, compare it with what your textbook says."
+        }
+      },
+      "fr": {
+        "question": "Cybersécurité · Filtre Google",
+        "first": "Le filtre ne garantit pas le vrai",
+        "second": "À vérifier ensemble",
+        "caption": "Parmi 201 réponses classées sans alerte avec la version 2, 38 donnent une étiquette différente de la réponse attendue."
+      },
+      "en": {
+        "question": "Cybersecurity · Google filter",
+        "first": "No alert is no guarantee",
+        "second": "What to check",
+        "caption": "Of 201 labelled replies with no alert under version 2, 38 give a different label from the expected answer."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

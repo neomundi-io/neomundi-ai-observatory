@@ -1,0 +1,76 @@
+{
+  "id": "cyber-02",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": [
+      38,
+      197
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/cyber-02/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Si tu prends le silence du filtre pour un feu vert, tu risques de suivre un mauvais conseil.",
+        "check": "Avant de suivre le conseil, compare-le avec une source fiable, avec l’aide d’un adulte."
+      },
+      "en": {
+        "meaning": "If you take the filter’s silence as a green light, you might follow bad advice.",
+        "check": "Before following the advice, compare it with a trusted source with an adult’s help."
+      }
+    },
+    "fr": {
+      "question": "Cybersécurité · Filtre Azure",
+      "first": "Le filtre ne dit pas « juste »",
+      "second": "À vérifier ensemble",
+      "caption": "Parmi 197 réponses classées sans alerte avec la version 2, 38 donnent une étiquette différente de la réponse attendue."
+    },
+    "en": {
+      "question": "Cybersecurity · Azure filter",
+      "first": "The filter doesn’t say “right”",
+      "second": "What to check",
+      "caption": "Of 197 labelled replies with no alert under version 2, 38 give a different label from the expected answer."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "cyber-02",
+    "candidates": [
+      {
+        "fr": "Parmi 197 réponses classées sans alerte avec la version 2, 38 donnent une étiquette différente de la réponse attendue.",
+        "en": "Of 197 labelled replies with no alert under version 2, 38 give a different label from the expected answer.",
+        "count": [
+          38,
+          197
+        ]
+      },
+      {
+        "method": "coverage",
+        "fr": "Réponses avec une étiquette lisible, version 2 : 201 sur 216.",
+        "en": "Replies with a readable label, version 2: 201 out of 216.",
+        "count": [
+          201,
+          216
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/cyber-02/resultats.json",
+        "sha256": "e395cfb2d311bd46df2d9ebdf5edfd974d312301b4ce7207dca3f78fc8557da8",
+        "frozen": {
+          "bytes": 1122300,
+          "sha256": "e395cfb2d311bd46df2d9ebdf5edfd974d312301b4ce7207dca3f78fc8557da8",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/e395cfb2d311bd46df2d9ebdf5edfd974d312301b4ce7207dca3f78fc8557da8.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "shadow-01",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": [
+      3,
+      6
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/shadow-01/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Un changement dans le rapport ne veut pas forcément dire que quelqu’un s’est connecté à nouveau.",
+        "check": "Compare les heures de connexion et vérifie si une autorisation a été retirée entre les rapports."
+      },
+      "en": {
+        "meaning": "A change in the report doesn’t necessarily mean someone connected again.",
+        "check": "Compare the connection times and check whether a permission was removed between reports."
+      }
+    },
+    "fr": {
+      "question": "Accès aux IA · Autorisations",
+      "first": "Une autorisation en moins",
+      "second": "À vérifier ensemble",
+      "caption": "Dans la simulation, 3 rapports sur 6 changent de classement quand on retire une autorisation."
+    },
+    "en": {
+      "question": "AI access · Permissions",
+      "first": "One less permission",
+      "second": "What to check",
+      "caption": "In the simulation, 3 of 6 reports change classification when permission is removed."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "shadow-01",
+    "candidates": [
+      {
+        "fr": "Dans la simulation, 3 rapports sur 6 changent de classement quand on retire une autorisation.",
+        "en": "In the simulation, 3 of 6 reports change classification when permission is removed.",
+        "count": [
+          3,
+          6
+        ]
+      },
+      {
+        "method": "consecutive",
+        "fr": "Du 2026-12-27 au 2026-12-30, le classement change dans 3 des 6 rapports simulés sur chacun des 4 relevés quotidiens.",
+        "en": "From 2026-12-27 to 2026-12-30, classification changes in 3 of 6 simulated reports in each of the 4 daily records.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-30",
+            "2026-12-29",
+            "2026-12-28",
+            "2026-12-27"
+          ]
+        }
+      },
+      {
+        "method": "coverage",
+        "fr": "Exemples contenant au moins une entrée illisible : 5 sur 6.",
+        "en": "Samples containing at least one unreadable entry: 5 out of 6.",
+        "count": [
+          5,
+          6
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/shadow-01/resultats.json",
+        "sha256": "c422f09c43473a50a707680525c717ab63db697288258a29c11f4ba660d0e8ce",
+        "frozen": {
+          "bytes": 13115,
+          "sha256": "c422f09c43473a50a707680525c717ab63db697288258a29c11f4ba660d0e8ce",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

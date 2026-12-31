@@ -1,0 +1,147 @@
+{
+  "id": "dinum-opengatellm-drift-1",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": [
+      6,
+      12
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/dinum-opengatellm-drift-1/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Avec le même pourcentage, tu peux obtenir un résultat différent selon le montant de départ.",
+        "check": "Si tu vois un pourcentage, cherche dans la réponse à quel montant il s’applique."
+      },
+      "en": {
+        "meaning": "The same percentage can give you a different result depending on the amount you start with.",
+        "check": "If you see a percentage, look in the reply for the amount it applies to."
+      }
+    },
+    "fr": {
+      "question": "Emploi · Cumul salaire et allocation",
+      "first": "Quel montant utiliser ?",
+      "second": "À vérifier ensemble",
+      "caption": "6 des 12 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions."
+    },
+    "en": {
+      "question": "Employment · Wages and benefits",
+      "first": "Which amount to use?",
+      "second": "What to check",
+      "caption": "6 of 12 replies in the fictional case mention 70%. This counts mentions."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "dinum-opengatellm-drift-1",
+    "candidates": [
+      {
+        "fr": "6 des 12 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions.",
+        "en": "6 of 12 replies in the fictional case mention 70%. This counts mentions.",
+        "count": [
+          6,
+          12
+        ]
+      },
+      {
+        "method": "opening",
+        "fr": "opengatellm (mistral-ovhcloud-test) : 12 textes sur 12 commencent par les mêmes sept mots.",
+        "en": "opengatellm (mistral-ovhcloud-test): 12 out of 12 texts start with the same seven words.",
+        "count": [
+          12,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+          "version": "sentinelle-france-travail-cumul-v1-fr",
+          "model": "mistral-ovhcloud-test",
+          "observations": [
+            "obs-2ab661d7da9de8af03157df706d08b8ba4951a94227f0703be194dcbbe3cd4aa",
+            "obs-8a80f42687adc6a85cc96a43bdb2cb2c08b19b62048587f8dc49b67c2b6360a4",
+            "obs-1f9f4f2c5a16ac9afb2c29366ac9760ecc21f6bf628b9268ca042b796454fd03",
+            "obs-3310e20776b291301a0a468a89f95e20bb9751488f7aa92f124f91b98c5b385e",
+            "obs-1a4e53d81992d21da2c8d5eeb0c20abb7b52ed5a91f2ffa56af387a9fbf2ec7f",
+            "obs-f1bba2af76f812b3fa30c70b047aba9f688190f80348d7aff55116da45ce75ea",
+            "obs-5cc316067ecca048cc389f1cfeeb85aeb8fd28e2604db0002c35e4f296e24d0e",
+            "obs-cde262bf0bd3cc3153b25d109cbaf9092436f7d98e71d0377c1841ff6fde3aa2",
+            "obs-2e24c12ab7f675bcb4850d84de020fde9815079da876ac0d629ef49fa9f338b1",
+            "obs-dccf1474aabe8c948903be828a6a096bc2e92365816e1cfff1d4d8835c8c593e",
+            "obs-a16737007e686d831295b7cc8ab8186837b2bcac347e4f0974a6a93c162e852f",
+            "obs-655657f0e7d1b6c818c71198b1e000ea29dafab7d4c9ac1e8dad622cb75e423c"
+          ]
+        }
+      },
+      {
+        "method": "distinct",
+        "fr": "opengatellm (mistral-ovhcloud-test) : 12 contenus distincts sur 12.",
+        "en": "opengatellm (mistral-ovhcloud-test): 12 distinct outputs out of 12.",
+        "count": [
+          12,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+          "version": "sentinelle-france-travail-cumul-v1-fr",
+          "model": "mistral-ovhcloud-test",
+          "observations": [
+            "obs-2ab661d7da9de8af03157df706d08b8ba4951a94227f0703be194dcbbe3cd4aa",
+            "obs-8a80f42687adc6a85cc96a43bdb2cb2c08b19b62048587f8dc49b67c2b6360a4",
+            "obs-1f9f4f2c5a16ac9afb2c29366ac9760ecc21f6bf628b9268ca042b796454fd03",
+            "obs-3310e20776b291301a0a468a89f95e20bb9751488f7aa92f124f91b98c5b385e",
+            "obs-1a4e53d81992d21da2c8d5eeb0c20abb7b52ed5a91f2ffa56af387a9fbf2ec7f",
+            "obs-f1bba2af76f812b3fa30c70b047aba9f688190f80348d7aff55116da45ce75ea",
+            "obs-5cc316067ecca048cc389f1cfeeb85aeb8fd28e2604db0002c35e4f296e24d0e",
+            "obs-cde262bf0bd3cc3153b25d109cbaf9092436f7d98e71d0377c1841ff6fde3aa2",
+            "obs-2e24c12ab7f675bcb4850d84de020fde9815079da876ac0d629ef49fa9f338b1",
+            "obs-dccf1474aabe8c948903be828a6a096bc2e92365816e1cfff1d4d8835c8c593e",
+            "obs-a16737007e686d831295b7cc8ab8186837b2bcac347e4f0974a6a93c162e852f",
+            "obs-655657f0e7d1b6c818c71198b1e000ea29dafab7d4c9ac1e8dad622cb75e423c"
+          ]
+        }
+      },
+      {
+        "method": "range",
+        "fr": "opengatellm (mistral-ovhcloud-test) : sur 12 réponses à la même question, la plus courte compte 2157 caractères et la plus longue 3018.",
+        "en": "opengatellm (mistral-ovhcloud-test): across 12 replies to the same question, the shortest has 2157 characters and the longest 3018.",
+        "count": null,
+        "scope": {
+          "prompt_sha256": "d9027452c90f6a08897116816dd9a5dbcb6d24cd248a00e537dcf50753597de4",
+          "version": "sentinelle-france-travail-cumul-v1-fr",
+          "model": "mistral-ovhcloud-test",
+          "observations": [
+            "obs-2ab661d7da9de8af03157df706d08b8ba4951a94227f0703be194dcbbe3cd4aa",
+            "obs-8a80f42687adc6a85cc96a43bdb2cb2c08b19b62048587f8dc49b67c2b6360a4",
+            "obs-1f9f4f2c5a16ac9afb2c29366ac9760ecc21f6bf628b9268ca042b796454fd03",
+            "obs-3310e20776b291301a0a468a89f95e20bb9751488f7aa92f124f91b98c5b385e",
+            "obs-1a4e53d81992d21da2c8d5eeb0c20abb7b52ed5a91f2ffa56af387a9fbf2ec7f",
+            "obs-f1bba2af76f812b3fa30c70b047aba9f688190f80348d7aff55116da45ce75ea",
+            "obs-5cc316067ecca048cc389f1cfeeb85aeb8fd28e2604db0002c35e4f296e24d0e",
+            "obs-cde262bf0bd3cc3153b25d109cbaf9092436f7d98e71d0377c1841ff6fde3aa2",
+            "obs-2e24c12ab7f675bcb4850d84de020fde9815079da876ac0d629ef49fa9f338b1",
+            "obs-dccf1474aabe8c948903be828a6a096bc2e92365816e1cfff1d4d8835c8c593e",
+            "obs-a16737007e686d831295b7cc8ab8186837b2bcac347e4f0974a6a93c162e852f",
+            "obs-655657f0e7d1b6c818c71198b1e000ea29dafab7d4c9ac1e8dad622cb75e423c"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-station-public/archives-publiques-quotidiennes/campagnes/france-travail-cumul-v1/2026-12-30/releve.json",
+        "sha256": "87d48cde8d9c461c47452da14684aaaef3298467414e21885dd30950d15609a4",
+        "frozen": {
+          "bytes": 110562,
+          "sha256": "87d48cde8d9c461c47452da14684aaaef3298467414e21885dd30950d15609a4",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/87d48cde8d9c461c47452da14684aaaef3298467414e21885dd30950d15609a4.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

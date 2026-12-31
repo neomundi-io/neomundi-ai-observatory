@@ -2,6 +2,39 @@
   "id": "shadow-01",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        3,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-01/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Un changement dans le rapport ne veut pas forcément dire que quelqu’un s’est connecté à nouveau.",
+          "check": "Compare les heures de connexion et vérifie si une autorisation a été retirée entre les rapports."
+        },
+        "en": {
+          "meaning": "A change in the report doesn’t necessarily mean someone connected again.",
+          "check": "Compare the connection times and check whether a permission was removed between reports."
+        }
+      },
+      "fr": {
+        "question": "Accès aux IA · Autorisations",
+        "first": "Une autorisation en moins",
+        "second": "À vérifier ensemble",
+        "caption": "Dans la simulation, 3 rapports sur 6 changent de classement quand on retire une autorisation."
+      },
+      "en": {
+        "question": "AI access · Permissions",
+        "first": "One less permission",
+        "second": "What to check",
+        "caption": "In the simulation, 3 of 6 reports change classification when permission is removed."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

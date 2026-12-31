@@ -2,6 +2,36 @@
   "id": "molecular-02",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/molecular-02/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Cet essai ne suffit pas pour décider si tu peux laisser de côté le réglage de la température.",
+          "check": "Compare le contenu des fichiers ligne par ligne, pas seulement le nombre de lignes."
+        },
+        "en": {
+          "meaning": "This test alone isn’t enough to decide whether you can ignore the temperature setting.",
+          "check": "Compare the files line by line, not just the number of lines."
+        }
+      },
+      "fr": {
+        "question": "IA moléculaire · Refaire une expérience",
+        "first": "Mêmes résultats à deux températures",
+        "second": "À vérifier ensemble",
+        "caption": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46."
+      },
+      "en": {
+        "question": "Molecular AI · Repeating a test",
+        "first": "Same results at two temperatures",
+        "second": "What to check",
+        "caption": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": null,

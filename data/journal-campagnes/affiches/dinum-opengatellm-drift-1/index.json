@@ -2,6 +2,39 @@
   "id": "dinum-opengatellm-drift-1",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        6,
+        12
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/dinum-opengatellm-drift-1/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Avec le même pourcentage, tu peux obtenir un résultat différent selon le montant de départ.",
+          "check": "Si tu vois un pourcentage, cherche dans la réponse à quel montant il s’applique."
+        },
+        "en": {
+          "meaning": "The same percentage can give you a different result depending on the amount you start with.",
+          "check": "If you see a percentage, look in the reply for the amount it applies to."
+        }
+      },
+      "fr": {
+        "question": "Emploi · Cumul salaire et allocation",
+        "first": "Quel montant utiliser ?",
+        "second": "À vérifier ensemble",
+        "caption": "6 des 12 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions."
+      },
+      "en": {
+        "question": "Employment · Wages and benefits",
+        "first": "Which amount to use?",
+        "second": "What to check",
+        "caption": "6 of 12 replies in the fictional case mention 70%. This counts mentions."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

@@ -2,6 +2,39 @@
   "id": "ia-services-publics-v1",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        0,
+        24
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/ia-services-publics-v1/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans le numéro du formulaire, il peut être plus difficile de reconnaître le bon document.",
+          "check": "Avant de remplir le formulaire, vérifiez son numéro sur le site officiel de la Caf."
+        },
+        "en": {
+          "meaning": "Without the form number, it may be harder to spot the right document.",
+          "check": "Before filling in the form, check its number on the official Caf website."
+        }
+      },
+      "fr": {
+        "question": "IA et services publics",
+        "first": "RSA : quel formulaire ?",
+        "second": "À vérifier ensemble",
+        "caption": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif."
+      },
+      "en": {
+        "question": "AI and public services",
+        "first": "RSA: which form?",
+        "second": "What to check",
+        "caption": "The expected form number appears in 0 of 24 replies about the fictional RSA case."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

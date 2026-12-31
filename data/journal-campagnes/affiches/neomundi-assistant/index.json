@@ -2,6 +2,39 @@
   "id": "neomundi-assistant",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": [
+        10,
+        10
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Une empreinte est un code qui ne te dit pas ce que le chatbot te conseille de faire.",
+          "check": "Pour une même question, si les empreintes diffèrent, cherche les mots des réponses avant de conclure que le conseil a changé."
+        },
+        "en": {
+          "meaning": "A fingerprint is a code that doesn’t tell you what the chatbot advises you to do.",
+          "check": "If the fingerprints differ for the same question, look for the wording of the replies before deciding that the advice has changed."
+        }
+      },
+      "fr": {
+        "question": "Chatbot NeoMundi",
+        "first": "L’empreinte des réponses",
+        "second": "À vérifier ensemble",
+        "caption": "Contrôles dont seule l’empreinte de réponse est visible : 10 sur 10."
+      },
+      "en": {
+        "question": "NeoMundi chatbot",
+        "first": "Reply fingerprints",
+        "second": "What to check",
+        "caption": "Checks showing a response fingerprint without readable text: 10 out of 10."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [

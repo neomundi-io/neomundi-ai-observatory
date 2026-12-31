@@ -1,0 +1,74 @@
+{
+  "id": "molecular-02",
+  "day": {
+    "date": "2026-12-30",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/molecular-02/2026-12-30.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Cet essai ne suffit pas pour décider si tu peux laisser de côté le réglage de la température.",
+        "check": "Compare le contenu des fichiers ligne par ligne, pas seulement le nombre de lignes."
+      },
+      "en": {
+        "meaning": "This test alone isn’t enough to decide whether you can ignore the temperature setting.",
+        "check": "Compare the files line by line, not just the number of lines."
+      }
+    },
+    "fr": {
+      "question": "IA moléculaire · Refaire une expérience",
+      "first": "Mêmes résultats à deux températures",
+      "second": "À vérifier ensemble",
+      "caption": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46."
+    },
+    "en": {
+      "question": "Molecular AI · Repeating a test",
+      "first": "Same results at two temperatures",
+      "second": "What to check",
+      "caption": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-30",
+    "campaign": "molecular-02",
+    "candidates": [
+      {
+        "fr": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46.",
+        "en": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46.",
+        "count": null
+      },
+      {
+        "method": "consecutive",
+        "fr": "Du 2026-12-27 au 2026-12-30, les essais A et B ont chacun redonné leur fichier avec leurs réglages enregistrés sur chacun des 4 relevés quotidiens.",
+        "en": "From 2026-12-27 to 2026-12-30, runs A and B each reproduced their file with their recorded settings in each of the 4 daily records.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-30",
+            "2026-12-29",
+            "2026-12-28",
+            "2026-12-27"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/molecular-02/resultats.json",
+        "sha256": "45c5af2b744c4bf3dfdf635e5f984e0231965d8151f3b45ea07d65f3296e0f60",
+        "frozen": {
+          "bytes": 12148,
+          "sha256": "45c5af2b744c4bf3dfdf635e5f984e0231965d8151f3b45ea07d65f3296e0f60",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

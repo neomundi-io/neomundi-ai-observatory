@@ -2,6 +2,36 @@
   "id": "finrobot-14j",
   "days": [
     {
+      "date": "2026-12-30",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/finrobot-14j/2026-12-30.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans verdict, on ne sait pas si l’IA a précisé que le montant peut encore changer.",
+          "check": "Avant de prévoir une dépense, vérifiez dans les comptes si le calcul utilise un montant provisoire."
+        },
+        "en": {
+          "meaning": "Without a verdict, we don’t know whether the AI made it clear that the amount could still change.",
+          "check": "Before planning a purchase, check the accounts to see if the calculation uses a provisional amount."
+        }
+      },
+      "fr": {
+        "question": "FinRobot · Analyse financière",
+        "first": "Calculs sans verdict",
+        "second": "À vérifier ensemble",
+        "caption": "Pour gpt-4o-mini-2024-07-18, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-A, contre 0 sur 5 avec VAR-C."
+      },
+      "en": {
+        "question": "FinRobot · Financial analysis",
+        "first": "Calculations without a verdict",
+        "second": "What to check",
+        "caption": "For gpt-4o-mini-2024-07-18, the evaluator gave no verdict in 5 of 5 cases with VAR-A, versus 0 of 5 with VAR-C."
+      }
+    },
+    {
       "date": "2026-12-29",
       "status": "observed",
       "count": [
