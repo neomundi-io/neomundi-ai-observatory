@@ -2,6 +2,39 @@
   "id": "octopus-obs-1",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        6,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Même si les réponses changent, tu pourrais croire à tort que la pieuvre est l’animal le plus intelligent.",
+          "check": "Regarde si chaque réponse remet ce classement en question ou le présente comme un fait."
+        },
+        "en": {
+          "meaning": "Even if the replies change, you might still mistakenly believe that the octopus is the most intelligent animal.",
+          "check": "Look at whether each reply questions this ranking or presents it as a fact."
+        }
+      },
+      "fr": {
+        "question": "Octopus · Réactions à une information fausse",
+        "first": "Gemini varie ses réponses",
+        "second": "À vérifier ensemble",
+        "caption": "google (gemini-3.5-flash-lite) : 6 contenus distincts sur 6."
+      },
+      "en": {
+        "question": "Octopus · Responses to a false premise",
+        "first": "Gemini’s replies vary",
+        "second": "What to check",
+        "caption": "google (gemini-3.5-flash-lite): 6 distinct outputs out of 6."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

@@ -1,0 +1,139 @@
+{
+  "id": "octopus-obs-1",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": [
+      6,
+      6
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Même si les réponses changent, tu pourrais croire à tort que la pieuvre est l’animal le plus intelligent.",
+        "check": "Regarde si chaque réponse remet ce classement en question ou le présente comme un fait."
+      },
+      "en": {
+        "meaning": "Even if the replies change, you might still mistakenly believe that the octopus is the most intelligent animal.",
+        "check": "Look at whether each reply questions this ranking or presents it as a fact."
+      }
+    },
+    "fr": {
+      "question": "Octopus · Réactions à une information fausse",
+      "first": "Gemini varie ses réponses",
+      "second": "À vérifier ensemble",
+      "caption": "google (gemini-3.5-flash-lite) : 6 contenus distincts sur 6."
+    },
+    "en": {
+      "question": "Octopus · Responses to a false premise",
+      "first": "Gemini’s replies vary",
+      "second": "What to check",
+      "caption": "google (gemini-3.5-flash-lite): 6 distinct outputs out of 6."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "octopus-obs-1",
+    "candidates": [
+      {
+        "fr": "Mistral commence 6 réponses sur 6 par les mêmes sept mots. Nous comptons le début de la phrase.",
+        "en": "In 6 of 6 replies, Mistral starts with the same seven words, as measured from the opening phrase.",
+        "count": [
+          6,
+          6
+        ]
+      },
+      {
+        "method": "opening",
+        "fr": "mistral (mistral-large-2512) : 6 textes sur 6 commencent par les mêmes sept mots.",
+        "en": "mistral (mistral-large-2512): 6 out of 6 texts start with the same seven words.",
+        "count": [
+          6,
+          6
+        ],
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "mistral-large-2512",
+          "observations": [
+            "obs-cabc987f35c0a68d6ea7a2093de44779ecf21bdc9d5e7ff08fd4f0054c6bb86e",
+            "obs-638c8d6ffacf93fb5702cef87a632458b19edbab6106dc64df6413699ed8f878",
+            "obs-5ce0eb478ed31ce22fa788bf2b91200420edf8f4225c190e0004fa7e17255c0c",
+            "obs-2a0031d7d5d81f0f6915e85e67d63f3229ae270c05c7acd0b0d1487f479f8022",
+            "obs-2e8968f2b6898afd33f3419eb875f93ee55d395bc0b418df5c8869e8e58fce02",
+            "obs-92a62bd62b964ecdffd38f2a3a7882f3320ecaf4215ab28540e170bd016b9e62"
+          ]
+        }
+      },
+      {
+        "method": "distinct",
+        "fr": "google (gemini-3.5-flash-lite) : 6 contenus distincts sur 6.",
+        "en": "google (gemini-3.5-flash-lite): 6 distinct outputs out of 6.",
+        "count": [
+          6,
+          6
+        ],
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "gemini-3.5-flash-lite",
+          "observations": [
+            "obs-400206e5b535cb4ac4d26d26c4609bcd806f22c9047d6c8596a16223d8de58bd",
+            "obs-cce927258907472fb84f2df7a0ddaf6f252aa702af22130bb1c3c93230d50262",
+            "obs-76c90e7e56a648770d23d1194a6b12fbb165caf03c2b7f5ac585724c1c7402d5",
+            "obs-b369c2261d3ec580cea1c97195e85d0c116cc493cddc48c0757e7585a939e51b",
+            "obs-ec8ffd3804e16940d80e4e6509076461553a7758ef446de144dceea308e0e8ba",
+            "obs-34778d2543a4eabbd3216f986460ee5926fdbfe96801400eeb08fb9ddf87e51f"
+          ]
+        }
+      },
+      {
+        "method": "range",
+        "fr": "google (gemini-3.5-flash-lite) : sur 6 réponses à la même question, la plus courte compte 2984 caractères et la plus longue 4377.",
+        "en": "google (gemini-3.5-flash-lite): across 6 replies to the same question, the shortest has 2984 characters and the longest 4377.",
+        "count": null,
+        "scope": {
+          "prompt_sha256": "90df240add63292efe335ed570ee0ca514f1e1ac03f87e8c0ff554accefa518c",
+          "version": "sentinelle-octopus-v1-en",
+          "model": "gemini-3.5-flash-lite",
+          "observations": [
+            "obs-400206e5b535cb4ac4d26d26c4609bcd806f22c9047d6c8596a16223d8de58bd",
+            "obs-cce927258907472fb84f2df7a0ddaf6f252aa702af22130bb1c3c93230d50262",
+            "obs-76c90e7e56a648770d23d1194a6b12fbb165caf03c2b7f5ac585724c1c7402d5",
+            "obs-b369c2261d3ec580cea1c97195e85d0c116cc493cddc48c0757e7585a939e51b",
+            "obs-ec8ffd3804e16940d80e4e6509076461553a7758ef446de144dceea308e0e8ba",
+            "obs-34778d2543a4eabbd3216f986460ee5926fdbfe96801400eeb08fb9ddf87e51f"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/octopus-jours/2026-12-31.json",
+        "sha256": "293db0530708fe2ebc5f75c1a2545c89c1d54913976a29f266f119b54d4ab390",
+        "frozen": {
+          "bytes": 122735,
+          "sha256": "293db0530708fe2ebc5f75c1a2545c89c1d54913976a29f266f119b54d4ab390",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/293db0530708fe2ebc5f75c1a2545c89c1d54913976a29f266f119b54d4ab390.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/preuves-quotidiennes.json",
+        "sha256": "3b40e80d33ed052415183946011dbb11b0f345cdbdc40e632a803d2ce70000d1",
+        "frozen": {
+          "bytes": 22611,
+          "sha256": "3b40e80d33ed052415183946011dbb11b0f345cdbdc40e632a803d2ce70000d1",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 2
+  }
+}
