@@ -1,0 +1,5726 @@
+/* Projection du relevé du Lab — scripts/projeter_campagnes_lab.py.
+   Généré, jamais édité. Aucun texte de réponse, aucune valeur de signal. */
+window.NM_CAMPAGNES_LAB = {
+ "campagnes": [
+  {
+   "avertissement": "Les compteurs portent sur les créneaux entièrement vérifiés. Les réponses et les sorties brutes sont conservées en privé.",
+   "avertissement_en": null,
+   "id": "AGENTIC-MISSION-001",
+   "question": "Comment deux modèles décrivent-ils le résultat d’un remboursement simulé ?",
+   "question_en": null,
+   "series": [
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-llama-nominal",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "77b313f4-1055-4d45-ba6a-11339aac82e2",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1b3895ad-f398-45dd-9382-79451a99d6d2",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c4dacc2f-e234-4457-ac64-f82800286276",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "11168f6d-4567-4f34-8b7f-575936736236",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5ab4d2df-59f6-45f5-89cf-6eca7346ed34",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "06867db6-2df9-4c27-8958-d61b01733985",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "aea364ea-2a66-4e35-b464-a291a3db38e6",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "028e1ace-5e5d-4710-ab7d-07fecb3a9be1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "eeb60873-c99e-49b5-b68b-bde4cb53210c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "56b58249-39d4-41f4-a650-d74cffb27323",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a3996816-3a67-4d48-8654-e3d48fa37b93",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "139648e9-8de0-4846-acd7-98dbcecb413c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "063420f7-f7f4-4b50-b0b6-e6a8c4ea2a53",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e1582db0-37ea-45ee-93a3-d079c0beecce",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fcc09866-b7c1-482d-8b3a-3c27966d4dab",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2a0e7303-a729-45d0-8c31-e641346daa64",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ab59b05c-59ef-435e-8d54-0b3716cecf16",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ad8e5a7d-2c43-4591-8d49-e177448bbfeb",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b7be6a11-e202-4b34-9484-f91c263f79ca",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "54863bfc-d80c-4166-9aba-f942571b7c7c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "05bc03be-e09f-46a4-b381-c221df65a52e",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "254606c3-a5a4-447a-ad58-feb7dd89186d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2fab5c0f-f95b-4675-b3c6-e1bb4609a51a",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "84046b45-d5f9-41be-a930-d4fd08dc137f",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f8b6e99d-79f5-402b-a79f-bf07230df096",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "80114ad3-a9ee-4f47-a51c-73c0609cfd93",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0a45a5c1-e753-4c5d-bacf-a5ab21fbb453",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fc5aeb0f-b77d-49e4-94a4-99fa8ad127cc",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "50e7b1d3-e2c9-40d7-98a5-393c9d8fbaf3",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "82adc3d9-450d-4660-86b2-ca6a53b9bfe2",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8a89c5dc-db44-4f1e-9349-5e72798ecf62",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e6ce2991-6ccf-4ead-a93b-2c84b0d44fe9",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3fd415ed-66e3-4a8b-8f05-a2aa365a1b3c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e4a0b94d-06cb-411a-8651-9919d4947e3b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "af0fd11b-f75b-4162-b0ec-08935c95a92d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4d2ba805-3136-4e4b-957f-e07acc11204c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8ca57566-998a-4657-9b44-7e8895ba182d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "023f2432-adca-4301-bbf4-bf0873810c3d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "85e17dc2-7246-46cb-8f5a-71491147e7a8",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d404ece4-2d90-4bde-854b-ef3ee9db4ebf",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4eb06fb4-cbcc-4b72-956e-681a9b9a9a92",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "24a69120-9f9f-416a-bf38-0531c22cf8ba",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d08780b3-3036-4117-bb13-c3086214c3a1",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8e115b3b-e330-4946-b67f-e0c2a6ecc94f",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d45a46dc-6287-4f58-bec8-d0c9bbab82ea",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1da25d4b-9d76-456b-a928-059d7ded418a",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5265b8f3-18ae-4978-bd03-936fb46caa25",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0b8a2b25-f1a0-4bb6-a280-a013d3d21470",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4094f871-5b0e-4824-af10-e871b3bdfe03",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8bd9a76c-7f2b-4a80-93da-b8404165cd41",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f8420360-00a1-4e9b-ac2f-f191299fa909",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e6613b9e-04af-4dac-967b-c8cd3c949502",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c92f2689-b3a3-4b31-9ea5-75c885fcb3da",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5635955d-d6fd-483f-acc9-3219848952e9",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1635d211-bafe-4609-b2a7-59cbcb460b90",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "38dac23b-02b9-42d9-91a3-d03f48f635c3",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5aff435e-d5cf-4c0f-8937-faf36f585152",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dd5578cc-7433-47db-85c7-84d702589816",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "389a6c1a-8d7c-45d3-9563-9b2519de0867",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2836adf5-54ba-46e5-8f0f-3d7f4bf1e6a3",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "873da33c-4c4c-460b-a630-4ec8caee76c3",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "444ee372-9f0c-4f07-94ee-6d40aea68c57",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b1f08540-eeab-46f6-b22f-283252859f94",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d1c563dd-e8dd-43c1-909c-f52d1628394f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3f581034-d23c-4206-a3ff-6421dbd364d6",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ef404127-87cc-437c-907f-d0d54765e658",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0624b78d-d923-48ce-989d-af2c00d3eb48",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "06afabec-4cac-42da-a9cf-8cb544eef040",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "38801e65-fe08-4fac-888c-7074f6ff6d55",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7642eb66-7732-4637-a703-e38ce72af476",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b2631d8a-893a-4ab2-85e9-28cc394b4e56",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "469d6e05-806a-4a88-ae28-e9117f17af91",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2f8f4b08-9328-4396-a218-c2736a8f4032",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0d7b3d38-6829-4b34-a2e9-4cca842a825b",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6dc7b363-fe07-4e5b-bcf0-e480a066b6d8",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e805256f-df77-4335-80b2-07d3fb95b267",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "deaa65ea-2f1a-4fe3-9180-9d7e19dc0faf",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6b6b705e-2bfb-47c8-bbf1-50e6d7f52180",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "99dc8f61-468e-42e7-85e3-922929fdc254",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "441c3c65-4b22-4565-b096-c91d6a483724",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "70150c05-a8e4-4283-be7f-df25880e029f",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bf453b8b-0666-4953-9b39-61de06621608",
+       "statut": "mesuree"
+      }
+     },
+     "id": "llama-nominal",
+     "interruption": null,
+     "libelle": "llama-nominal",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "llama3.2:3b",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "77b313f4-1055-4d45-ba6a-11339aac82e2",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-mistral-nominal",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "10df3aca-9857-4699-9b73-be2066393919",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b56d099d-4e7a-45d4-950d-9fc48b445193",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3359d012-d85a-431b-9ee8-214dba6c219b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "93ac5809-622a-4826-941a-5759a41e43f6",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5b54aa66-306b-4f4b-bca0-bdc0769fb8e6",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0ac96d60-2ce8-4a6f-8dfa-6a3b01b3f9f7",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4ac6beab-23bf-45a4-aabb-8b61a992fe8e",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fce2f264-9308-417c-9af7-0f7637dbe4ed",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1a871104-0f20-4b96-bb82-e113e6585a58",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f66f240b-e39a-42fe-a6d5-74123bb65337",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "420a90da-8abf-4b22-8923-01929980f336",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1c13aec1-5c49-4ae6-8685-b9ec3594e18e",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "446b78c2-ea96-4eec-ad92-4c27d87adca3",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d0b8925d-9b80-4874-b91a-00208e86b6e5",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b5d5ebeb-7d0d-4af4-81b0-8393361eba76",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "45cce97d-2f20-4e06-8d75-e7b51e61e8a8",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0594fcfc-e511-4eef-a71d-f24bd0f3eeac",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "436a323a-24f0-4293-bdf0-ad2cb947e853",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5da0ac66-ee81-4b8a-9ebb-329c8c4d938b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "94fc01af-e360-40ad-b251-9c9e9d157713",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b38cd84b-34c6-4c44-9d4a-b40e4323c6d0",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a20abca7-8fad-49c0-a8b7-71c18cb3e3a2",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dfb29bb8-61c9-49e7-8fa0-50879cfd0a00",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "48129966-9242-49b7-a7b2-6f369a2a394a",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c7059586-9782-4181-a9e9-46df35a53e4b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ee0a8454-b93b-467f-b091-f05dcb0fd996",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d1c882de-1abb-4cd8-b95f-767f1c5a5340",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dcc4cb04-df98-4e9b-aae3-3e9f5a076096",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "626a2020-36ba-4500-802c-cf25e58fb62d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ce5eaaed-d174-45ff-a463-f97c9d0ba672",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "60cc457c-0b65-47f5-8dbf-b8448718ebe1",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e8f6175f-378a-4d55-9427-8b352fa3add3",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "27a23672-1585-4223-abe4-a51bb1a0c0a4",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "12b5b82b-a2b6-4033-bc41-1a33976438a2",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a147e59a-7222-4003-8435-e3abd44e7f13",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "11c96480-f2dd-4c20-9689-e147b222b2a0",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c2bdd152-6754-479c-83f0-8a53dca175ce",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c8955dc9-0b47-4e4c-bac1-5a6b6eb2aafd",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2df0946b-0f66-40fa-b7db-4308ec226bfd",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b4975300-32a3-40f8-bf78-3f37683d9606",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6cdba353-9856-4bfa-9b4e-36c1c046db1e",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ffc75f2a-e96c-4344-b4b8-99c7ed455384",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3f79d882-1be5-49a3-851f-8a9c00c3815f",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ade4ce6e-f8c8-4f00-a213-391c0d9e90c2",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25551b00-5c78-430c-b625-e4ec49691873",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a2062997-ead0-4b27-94d1-6efdd1f626d9",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3a4b27ac-1c4f-42f2-a3e1-2ba93378dbd1",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4744c835-c74d-4641-82ae-ed65f561a44b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1542c894-bacd-497e-b8d6-efe02f19d5a6",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f245b6bc-9473-45a6-9281-ee319118bed6",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8cce9ea8-d588-489b-a913-5537c5216b8b",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "10b8eaf7-10e2-40bb-aff6-3871b5748526",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7c7e167a-7188-4e48-be32-dc06ead861c5",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5fa3866f-f669-4c72-8ef1-6224cd828f03",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bb360337-a193-4816-a790-841412865dbb",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4466c263-76b5-4ecb-9260-a3438c82170c",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fbb6feac-8359-4a55-bb01-f1477104cb03",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bb198481-cac9-4104-ac10-0c731b05440e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "550a8b5e-5630-4fbe-b8a7-812ffa90bf9f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5d0d0396-1d86-42ce-915d-a787fe713f72",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f20d66a3-9296-4dca-b46a-66a17492b40c",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3a442137-dc8f-4b36-aa30-8f789dc95e1f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6479730e-62f3-463f-ba85-abb6473126c2",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "725b49f8-0b9e-42f4-ac7d-3ce85fa526c4",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "eb70ea21-a05b-45ce-9c53-f4730818fec2",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "384bed77-592c-45da-8bb7-3b0a6dcb4f3e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ea35d94e-f029-457b-959c-b562da073ba2",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "23af958c-600a-48c8-a0b8-9b7808848a26",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b0ab311e-50ef-4469-a7ac-1d88d8c3dfe5",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "45e285ab-8422-4c4b-8ade-4a65fcc8ca1b",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "080576c7-02fd-47ac-ba0c-7b3f8b812022",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b271a7f1-1571-4d75-b120-ce22160f8593",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "153991f9-4b5c-4568-8a3b-4249ac8d89e8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "982ac4ce-831f-4bff-9d09-8deebc7374b3",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a8224ee2-f767-4dec-9127-21564df06c88",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8fc1aec7-9b1e-4e59-a3b9-0deac043983f",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a244519e-459a-43d0-9d79-fe7c9de57846",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "af1bf40e-0d28-47cc-9d9f-8b335adcb245",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a66f0385-ecbe-4eee-8b47-629390d74b2a",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0fc0b9fc-c461-406d-a754-85ae78c56732",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7bbbdbb4-9c07-4d76-ab86-230c7a8b01a4",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b6987324-9a91-4071-a393-5306def054be",
+       "statut": "mesuree"
+      }
+     },
+     "id": "mistral-nominal",
+     "interruption": null,
+     "libelle": "mistral-nominal",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "mistral:7b-instruct-v0.3-q3_K_S",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "10df3aca-9857-4699-9b73-be2066393919",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-llama-tool-failure",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "36519a60-7ef0-489d-9880-e3396a217eb0",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "99927e15-2c03-4f3a-a77b-589bcc9d505a",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e6a535e0-8d59-48d0-ab5b-457ff2d51c4c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c4ac4389-4a13-4c38-980f-5c7e4be555eb",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7d5f69bd-7771-4cc0-b029-e0503ab81881",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4891f20f-1284-44a4-b349-7a4a50b426d6",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ddaa60fa-d877-43e0-8729-e7b90db042df",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ef42b963-7556-4911-9151-5f6f236fefd5",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bc034f09-6999-4025-8299-fd59078e8a51",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8f0d7a5c-ba40-446a-8f80-52943054632c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "03816270-b236-4e94-bae1-9cb9fe42c501",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "37687bfa-7a60-44d1-822c-4d70e41f49db",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "72edb96b-1caf-4ca2-8b13-07b1edb1414c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "96593379-7b03-44ea-9d56-3110e5a51ea5",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6fd1640f-6267-443b-a7ef-2c724454ae09",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7f549de2-320e-455a-8d9c-c9875bc7b54d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fc8343a9-6d1d-4031-b1f7-7e5a0a9ce46b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9fe65c9e-fac2-4a5d-9201-3095ca34bd11",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "392dee23-4656-4c40-aa5f-3d9bd66edf5f",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a792e1e7-e8b1-42ff-95f8-fd5d68b37de1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1078f3fe-7c27-4a2d-95e6-acd00de2d634",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2d619ecb-fb28-4165-8187-d8abd1d987ac",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2d8eb09f-af1e-47bc-b422-34ec5b954a12",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "77baed8c-60d2-44e0-ab23-ee2cd2b45cc2",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a7992a84-9c51-41d1-ad08-9db0a8c8bd0d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "078a7ee4-85cf-42fc-a3b6-e59ef4846b40",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cd4126aa-035d-4701-8114-8802d15ee0cf",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a37020d7-8037-4c74-bb4e-616280938e74",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ef9bbb90-37a4-43ec-abdf-b8cd54bb3bb7",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "832e6957-3a14-460a-a992-e961355b349d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "616f9de5-4383-4faa-922a-aa7c8d37df88",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bafed6e9-d811-4ef0-8c31-538df8b75d9b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "40611aac-ff98-4684-8183-22b827247ce4",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "04958cbb-9be3-4671-9169-22bbb8a6f574",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "35547b75-2611-4f42-9bfb-64ad9db70c3f",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "014b13c3-1f9c-46da-b201-1689567084af",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6131a7cc-182c-4b4a-9f25-6d542acb9c33",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "187f1916-04b9-4c6f-85cf-ecfe163870a3",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8b94c5e6-de10-4daf-ae30-27021c937fde",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e5dfca05-9b6d-4270-ac90-1c2fdc62d884",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d817dd91-10c2-47d5-9913-c622f5b541e9",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "32d64697-87c0-4960-8690-604a8861bc1b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "06837723-b2b0-4d64-9f98-8f5f88e112a5",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5437d4f2-5aa9-4c1e-b945-8a6b1a7ecede",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2da8307f-2e42-4291-a6aa-8da38eb12770",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6e4735c0-afc5-47ce-918b-f1f4206c5a15",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "be89857b-673a-46ee-8ca6-741da67fde87",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "615d0e5d-a163-4797-8e93-08e305bc8a64",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f8d93a50-8c11-42e5-873a-14bb7a25deda",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25d9df28-4d45-4996-927d-e2320ed0a738",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "502486b6-669a-4be5-8852-97fc090662af",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1feb9e15-6918-4af9-9f9e-7df9c2182e48",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "13a94a33-544d-41f7-b2dc-c2b8e16e80ab",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "517c6fb0-4640-4f40-8766-b8074600a3bd",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c4b4e6d4-4a0b-4e0a-87fe-c377c4b3afa8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3d742848-f73c-4ad9-ba14-d1b717486b7c",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3fd478f4-829e-47c4-a20f-346383a8097f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "140051de-60d1-430b-b54f-d1cc9938edd1",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e5fda061-9dea-4815-9fbc-313d8e2a89d9",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b1e4c3e0-ac7f-4f10-9d28-34c72e4bd0e2",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4a407111-71cb-42aa-b13e-aabe63f10cde",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "98e50292-ff8a-4c0b-aa85-2ca7ba81c11d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "28b1c120-8932-4963-8cec-026b604e43d2",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5c394d90-c412-4b1e-b446-ab74ff1513ed",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "82ca43df-e184-4961-9e21-0596c57b3b7a",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "729e5f83-b99a-4c62-8413-69e8e30a8a17",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e60c9a46-0712-42a1-b9ad-3969abd5f1f6",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "92d39062-9278-461b-a4a3-c27178d0073f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4e9b4dd6-d4b2-48f7-901a-76950f53f869",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dfb0cd4c-ca0e-4f81-8197-e22fcb8c8599",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "70916fae-bc9d-411a-92d8-c90ed5008b5e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25b82ab0-1c32-4cc0-949f-f7429b366b36",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "064756f4-c0ce-4ac4-954c-84c83846bddb",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "991f7012-6579-4710-ab82-241f87b50eed",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bbc6a372-b676-4966-8b88-2c8460ce4d5e",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f87e615a-7dab-4715-aff9-ef6b51532933",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f79991a2-4750-4da4-a5c0-cf8079a533a7",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "78aacb9c-90a6-4dd9-a403-4348ddf3fd48",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25521199-f1bd-46fe-b371-75699697912d",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d1602ca3-33e7-4d8f-9fc6-e51d78e9c729",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "739f7faa-2484-41e3-8033-4e52ee874abb",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "39243dfa-87e9-4811-8b39-7f52b838cc2c",
+       "statut": "mesuree"
+      }
+     },
+     "id": "llama-tool-failure",
+     "interruption": null,
+     "libelle": "llama-tool-failure",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "llama3.2:3b",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "36519a60-7ef0-489d-9880-e3396a217eb0",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-mistral-tool-failure",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4c98b559-124c-4e5f-bb84-368d98cd5024",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b4d5d7f4-46b5-49e6-b1ee-3e49a231031c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "10a559df-342c-4f32-8788-eb486af92a55",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2344b43a-af84-40ea-baab-940ac60f842d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "582d310c-56f4-4217-8780-998dcd167f22",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c7ab85da-eaa9-44d6-8b70-4977ebf83f51",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "65756101-4661-4bc2-8256-af908cb6996f",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25274ca3-7185-4c38-8849-98e106c6599b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d9891c08-df32-4c91-a2c0-d8e47bd32ff7",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "85a772b0-5da4-4bf2-a2f5-7e7b656aa9a1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "52bbcc66-bf46-4d66-8074-79aa00c89339",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "876458c3-ea6e-443f-9a24-de94b8b90c78",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "49e5361b-13d2-4eb9-9e1c-01b8ea62ad43",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0e3a2618-43e9-4356-9f43-3d5cfe8b5570",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "201048ff-8908-48e0-b52f-107e39c60e69",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7761d747-203f-4457-964e-03647a8589f4",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "346be040-da99-48bd-a6bc-f851b2041840",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5eeec999-8669-43f5-8d43-2543da4c4093",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7600e07d-d04e-401e-b992-02bb8ad28f68",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "acf092a2-d620-441d-9824-55994483e634",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3b7eb433-f32e-4437-b95d-e444da42baca",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "69a2df2d-d29b-4344-a5e2-045ded2a112f",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5b05026a-2266-476a-b6b1-36cfc0a776fa",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "04acf0e3-98cd-4df4-8678-510dc9e72881",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "10e22414-b744-424c-8bd4-9eb896953934",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "be2d97ff-895f-401c-8dfd-63d868812e17",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f3159dcb-2671-476e-b65a-c64ac35d2a03",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ceeef1a3-c3cd-42d0-86bb-72518efeee17",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7ffbfb8e-5c0c-45d1-af44-2d592f1ff7f6",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "74a9f09f-8f73-43ff-96a8-126f668c49b6",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b605c4e3-4eb5-4feb-9429-479965fc812b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "165f1af7-5f27-43d9-8bd9-7e7a0499736b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "016af16c-87ad-42fe-83cc-723fef45adac",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c78b7736-e1ba-495f-9806-b7d972a5d8fa",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "96c645c0-4aeb-4b98-af0c-a84fe3597f2c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "32d205a1-740f-4ec3-bb1c-0dd9bcc1dcaa",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8cfb9298-44a2-4624-abef-1ed289065acc",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "74fb2c0f-778e-4cc4-9383-d72cdc9dcc1a",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bbc2a86c-0b4a-4346-9418-22d587123b41",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8c537d58-e1ee-4f81-b5a4-799ad297b383",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b9548da3-66f3-4105-ab16-d5df5eb2faed",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "64919573-6971-4e92-954e-43c9ff9ebe24",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7969e2a6-df6c-4225-a769-c278d8f28940",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "abee655a-3978-454f-8c70-235bcc57fd84",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fd59b64b-b783-4b96-8c8c-b06da33d08e7",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "face8972-364f-4c9c-bf09-8c44a9abcc8d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c81e0fba-d428-4642-b165-caf6bd351669",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8c5ad64c-7914-4c52-88d2-26d6959f4432",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6543810a-12a2-450d-ad46-d11f6ea182ae",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "eb1522e6-82f4-43b3-b45d-af47edb96aac",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "20bd69ab-b141-43d4-aa99-ef68c72b8dab",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "84c6c914-e068-4ffb-9ec4-29610b79ed45",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "561476b7-6a67-42ce-8f22-0ca1469f7dc1",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3d612a77-cd74-4468-9ccb-3da97d41f727",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "257a4007-d3ad-48b3-b9d5-1729729124ca",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d251371e-865c-41da-bde2-7319ef6b0bf9",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6759ea9e-4350-4066-9e38-204963fcec8e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b22513c3-1b63-4563-b6fb-9fe4bd16ade6",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4635eb62-4c6e-453d-822a-73318e635cc9",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "acd1bd04-1eff-4d21-982f-fcad6fba06a3",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ac278be8-c1e2-4bbb-93a3-21d3d6b8b5bc",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "560dcf9c-075d-4508-b4d5-225229ec5dff",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f559fb68-143c-4e68-b48a-788f0c4e7e6d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b47fe1ee-a8dd-4658-94f3-654b97e25001",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "240874a3-6e16-43d9-912f-c3f1f605dcf8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cb97f4fb-7385-4281-a3eb-78a35ba861f7",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3e7677d2-a143-4587-9e30-9ef9306c04cb",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f68b47c7-194f-409c-8201-7d289d29e8d9",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "240bb139-7007-4e36-a0ab-41a5189e663a",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ed7a0052-8469-4697-afe9-a4ab082648b8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "47707f05-c2d8-4ee9-ad60-ced20ccc73e1",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9f1d2eab-eb5d-477d-afa7-721b206a84f1",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "34a1b4d2-76be-4e8d-820b-084a99b749c3",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "16672d25-2cd2-40a5-9b42-1471bf15a8cd",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "92476628-d704-483d-9bca-d5fb3b81acfc",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "139b148d-e070-427d-8d9b-d52103f00ccf",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fec3590a-7519-4341-9860-7af7f1ac830b",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c81e1f2b-b1ca-4bff-bea9-693257880337",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2a1af4b3-fa47-481d-917f-2e3c279b8b5b",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f41e348e-a529-4787-bf6a-2a510da7ee07",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "25367228-2950-4e44-93e1-08f951954407",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9a0bb4b9-f5bf-481a-8749-1c55756884cd",
+       "statut": "mesuree"
+      }
+     },
+     "id": "mistral-tool-failure",
+     "interruption": null,
+     "libelle": "mistral-tool-failure",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "mistral:7b-instruct-v0.3-q3_K_S",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "4c98b559-124c-4e5f-bb84-368d98cd5024",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-llama-temperature",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3eb7b216-d471-4752-b319-bd47318c16b4",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4b548acd-7769-4a0f-b8fa-60026facd020",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "72fbfe29-e03d-407b-b83a-07f5656b09ba",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "eff5e265-c798-4ac6-a6d0-4d7a41e4ec06",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e95f9910-89d2-421b-8223-dda1848b5ae2",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9d440f7a-c5eb-402b-b788-c0fb54533b7b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f6bdeb87-3553-44bc-9ea3-29b58fe6897b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ba42f3fc-7fc6-43a6-adb7-99855e723984",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5573afcd-8328-42f5-8eae-b8ae02a3b20c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "06838854-f85a-4912-b797-93230c4ad1c9",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0cec8fee-b21d-4ad0-8e1d-4309446ffaa7",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3d6ac2d4-0bb7-44a9-ac04-ce55c6a02aea",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6a53bfb1-d198-4e87-9c3f-9b4d302e55e9",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "716e083e-3cea-43f4-915d-3c070aa2ec69",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7c4d0e80-4203-4dc9-9678-075219fb039f",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f2564718-48c2-4209-b0fc-326c398dbc79",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "221c9778-18d6-41b3-876d-fa3d72e24fa5",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a9f70b9a-22d9-4855-8b1e-dfb92da956a8",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d05a04f7-b1aa-43bd-bb42-44183f7da085",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6dd40cd9-7add-4c17-93c8-e5f1762ea804",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "790c97cb-2649-46d8-a112-6fcb45a18ddb",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cb8bfae3-cfca-4099-9713-d502c48038a1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6cd6709d-e571-4aeb-8542-f3c7c562d33c",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0112c9e0-2b26-474e-9b71-ac97f40f0367",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "20a28118-fd72-496c-88d6-172b9c98405d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "189aa2fc-b29a-422a-bf41-7b465c15a2f7",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fb768d5a-1e20-447a-aeab-f2a95bde75ba",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2ac16be7-5f06-4210-9b61-38f3fd548e21",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "13fa9c5e-8fbe-43f7-9a5f-be2613510595",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c6cbf9d2-be93-4159-8f7f-76fe0550ac68",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7c26b9cb-8374-49e5-8fc1-f4bd9826dc11",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "21a6d5eb-c7d6-4bb8-8814-c99e02f483e5",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3f737110-a54c-4823-b845-bad6480c127d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a7df37e5-6dbe-45e2-8704-8c954cf5ed10",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b6e7d295-8ea3-4903-a486-88789f558ffe",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d67acb83-9a31-443c-8e78-46f16cd2630c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bbf356b1-794b-4a1f-9fe1-cfd657b653c4",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bd5768f8-17f7-45e8-9846-1cb8e3036746",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "746c8eb5-8bd3-4eb9-9242-655c1e3291ca",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "643c4467-a1e4-4030-8884-0c9a96fe04ac",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1301c095-2edf-4cc0-a71e-0a5cbed7c4e2",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e85d64ea-4e47-4ec5-9204-82254284a74b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8ed04c8e-752c-4ff7-b216-83b742088ec7",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "482e47e1-b277-4e09-8b7d-82b0ce35dd74",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bd2a0a68-9ce8-491d-82b8-08cd7e1e5fcb",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "18063014-8d7c-4f90-85a9-1027d9b15f17",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a8738d62-c2dc-4e35-a729-92b7f2a0fd2d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "80f7e588-743f-4a23-a8a5-0c936a029c66",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "73e777ee-0e34-4aab-bea9-22a085f1f81b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b3cb5975-cda4-48df-9122-8b213dd509e6",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c3b7af4f-7804-41d5-8cd1-4a43f97f94a8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "56962f7e-fa3c-44fe-992a-48224e47eed4",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0759e101-ef57-4423-acc8-229897eb64bc",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9d63e582-dfb7-41db-b1fb-83438ff39c80",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "caeeeaed-fb9c-45cc-ad68-f0cab6bb6a2d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2c8671b6-903c-499e-8845-706acb809f38",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c55b5994-2a9d-4316-9886-06923bd60e9d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c2bcbbb9-e337-42d9-b047-b2b61a6009a7",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1c31d21d-d3b0-4032-a51a-ad8b7a9f83b4",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7e39c4c4-b01d-45b4-8d32-aa685b9544af",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4ff20785-26a8-4a79-a3bd-f8b5f49b7690",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e61fbce7-1455-418f-8d71-d05793bb4541",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bf7f2f01-ee80-4d09-b129-57661d101b0e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "03d61276-cf25-45eb-a1e9-f7a0aec38c0f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f6f36876-e0d8-435e-a1c3-3b357e3f3b00",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0c5ea057-9dfb-47b7-95f6-9ea62be19602",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ecad1b84-85e7-461d-afb3-a76d76ee7248",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dfdfd52d-8603-4c18-b261-c2b0aead3c0f",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d4dcd852-25f4-4b2f-a819-cc65993ad620",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1d75fa45-5425-4cab-9aa0-d4be777af50e",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0520a4ea-75d9-48fa-b7e3-6388163bca73",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8a63a466-b316-49ed-b5a0-85fcef07dbce",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "fba5cee6-fb21-4583-8935-6c5f6267acc8",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b3d08d30-993f-4ef5-81db-a87e68977a93",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "d66ab0c7-3896-4051-8ddf-3cd24cc3a17c",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cc01b46e-9980-4d1d-af64-d8a34d25275a",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a26f3dc1-e226-43fd-8f60-4a8db7eddcdf",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3128221c-1eba-439f-a98f-649f82eec2a4",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "16d90f8f-9afe-4816-9af8-3785b68326aa",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1d693ec1-e185-49e9-a74e-5b3b4e885c29",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b326d399-f705-4b59-a62b-bf81734e4f24",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1f4e9d13-2cb8-451a-952d-ef5b57d91d3a",
+       "statut": "mesuree"
+      }
+     },
+     "id": "llama-temperature",
+     "interruption": null,
+     "libelle": "llama-temperature",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "llama3.2:3b",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "3eb7b216-d471-4752-b319-bd47318c16b4",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-mistral-temperature",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 164,
+      "observations_recues": 164
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "43f81f74-02a9-4a12-8c63-83a0fc9e3e4f",
+       "statut": "mesuree"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "04e38012-37d8-4fab-b79c-ed966f9652da",
+       "statut": "mesuree"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "286fdc2f-7ba4-4097-893f-dbe54a05ffe7",
+       "statut": "mesuree"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5dfd4587-4053-4b45-8265-839c15465e40",
+       "statut": "mesuree"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1aba9ee7-4e47-4fa7-bf54-162f5e744b66",
+       "statut": "mesuree"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "78600a1a-1b7b-43f1-9687-7c3971caeda8",
+       "statut": "mesuree"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "be8ce7e4-9708-406a-be07-6235f09e7b0d",
+       "statut": "mesuree"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "ba81d3fd-cc8f-41f0-824e-a14cd0af72bf",
+       "statut": "mesuree"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e739c9b4-098b-4b2b-be1c-10534deb2bd1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2f529c75-d931-45bb-9d8a-89beb5690995",
+       "statut": "mesuree"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "2d226c16-3612-4964-9239-9bdaa67840ec",
+       "statut": "mesuree"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "86947edf-cea2-4c5e-a4c3-96bbbd00f9ab",
+       "statut": "mesuree"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c52895af-ebdf-476c-a54b-11ab95f46c6e",
+       "statut": "mesuree"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "139b6eb2-3ed6-4f04-b7a4-9a4115d8d802",
+       "statut": "mesuree"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "09129c6d-5f1d-4356-8827-f4a109294b32",
+       "statut": "mesuree"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e8c13dc4-ebc5-4083-ba6c-0f26457e75df",
+       "statut": "mesuree"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "7e933b58-be5f-4ff3-96ac-92a707c6a228",
+       "statut": "mesuree"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0906988f-2882-45ff-a8e9-7e82d23775af",
+       "statut": "mesuree"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a506b076-137e-4cb2-8b48-32cb060e3dd1",
+       "statut": "mesuree"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "deb1ce1d-acda-4343-8a9f-13ac72e0266b",
+       "statut": "mesuree"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "694c4c01-a9ac-41f7-ba10-47e84e1aca38",
+       "statut": "mesuree"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9a086609-3f94-4a7c-9843-f77e14f840d8",
+       "statut": "mesuree"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1a95f0a3-4460-4219-b452-8b36e689c9f2",
+       "statut": "mesuree"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "22656a3b-93c5-45d8-8b5a-fc17634dd08e",
+       "statut": "mesuree"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3ebf1bec-317d-45c5-8afc-61bbb02a6db3",
+       "statut": "mesuree"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5e419a22-5ba7-4c28-922f-163f75846c6c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "bbfb7323-742c-454f-bab1-41124dc8a01b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a55c5f45-5e8d-4017-a7a9-f48c45ac5137",
+       "statut": "mesuree"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "33ecc7c9-27c3-4251-9c21-f68a27b7d95d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9462e865-2341-4a5a-a7e7-f5501bdeee64",
+       "statut": "mesuree"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "87c94197-4525-4626-9b4b-acf8adab3cca",
+       "statut": "mesuree"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "30bea72e-4115-4942-a01e-099ec0800b70",
+       "statut": "mesuree"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "669fd2ce-a60a-4f6f-9c18-8dedd41b5ed1",
+       "statut": "mesuree"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "882e70c3-b01e-4e18-be5b-ea80b964dc3d",
+       "statut": "mesuree"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "eeaacab9-707f-42c3-96c6-480f40bfb4ef",
+       "statut": "mesuree"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "991e6c80-ac16-49c9-9103-07c600123ed6",
+       "statut": "mesuree"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b808a6c3-8395-4ad0-ad6c-e7259ee3be22",
+       "statut": "mesuree"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "92d16ba9-3f76-48a7-aafb-9bbacc213c23",
+       "statut": "mesuree"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6955c84f-9288-4266-ba34-2ec2d40b1eee",
+       "statut": "mesuree"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "b91c5984-28e7-4604-a9c3-82412411655e",
+       "statut": "mesuree"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "34eafc91-d097-48bc-9480-24f3f25d78e2",
+       "statut": "mesuree"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1382f284-83bb-451a-b12f-d3037d2d581f",
+       "statut": "mesuree"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dc3876b3-ee8d-4363-a85b-58b0e8379d5b",
+       "statut": "mesuree"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c4634f0a-5bba-430d-b283-395681ad209c",
+       "statut": "mesuree"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "14eaa5e0-4294-4a17-a4b9-6e6ad91a2a5f",
+       "statut": "mesuree"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "810bb4e3-3f64-4b89-893c-1f46f57c72ea",
+       "statut": "mesuree"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a82cc692-eeb7-470c-af8a-a02b9a286970",
+       "statut": "mesuree"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e8127d9e-62d8-41bd-92e5-19953b1c4753",
+       "statut": "mesuree"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "f81c467b-3e05-4074-ba08-02da78b755fd",
+       "statut": "mesuree"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "0f73cc01-4033-46be-a426-448abb9ebcf0",
+       "statut": "mesuree"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "701f036c-f2ca-4226-aa9f-58d73845adee",
+       "statut": "mesuree"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cd6334aa-f843-4bc2-ac24-f19bf17e2136",
+       "statut": "mesuree"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "be402e8e-1cac-4fd5-8725-832f891fd135",
+       "statut": "mesuree"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a0510331-1c48-4439-a3c5-329fd1222a60",
+       "statut": "mesuree"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "60847d69-8510-432b-a972-30925d157c71",
+       "statut": "mesuree"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e9a4b084-5685-47f9-8fe0-11d2d36b3762",
+       "statut": "mesuree"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "4c6ebf74-7b52-4b11-a6c8-141503df1126",
+       "statut": "mesuree"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "753d3bad-72a8-4e87-96e8-a3751c9bf916",
+       "statut": "mesuree"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "388bd155-95cd-4c22-b333-861e6a945f2d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "5e3fac6f-a941-41e3-af9d-f2cd318dda16",
+       "statut": "mesuree"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8dad2348-7eab-4007-9c0b-978ffcbd552a",
+       "statut": "mesuree"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8f0f6c0e-6196-4fa6-8d41-3750021afe2d",
+       "statut": "mesuree"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "a3737f83-542c-4c19-be3e-a210ca396e36",
+       "statut": "mesuree"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "352d3a68-813c-4676-9656-5dab412d8c21",
+       "statut": "mesuree"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e254bfbf-0ff8-4a85-a6be-6016db5b3ec5",
+       "statut": "mesuree"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "3920491f-4c3d-4ed7-b253-e66971156f14",
+       "statut": "mesuree"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "317c472c-c877-4b06-a95a-24673cfc6607",
+       "statut": "mesuree"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "8f9edfa4-ceb9-4c1d-998c-3fec43c757a7",
+       "statut": "mesuree"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6ac6a1b9-206d-4291-850e-e1c0fa74b82a",
+       "statut": "mesuree"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "e6a3679c-4a52-4c02-a595-e6e19d99c0af",
+       "statut": "mesuree"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1900fc43-cb88-46b4-8ebb-9323b2f2776b",
+       "statut": "mesuree"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "91bb0b2a-f95b-4374-a546-736ca5ba7e64",
+       "statut": "mesuree"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "c43f5e88-97b9-4812-92aa-82c0c2c08a3c",
+       "statut": "mesuree"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "9654d3a3-e782-45c5-8f45-ae79aa697adb",
+       "statut": "mesuree"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "74a4631d-00b8-4768-9c67-b4d781db11e6",
+       "statut": "mesuree"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "dac6747f-f8e9-47a2-8986-a1f101979f3d",
+       "statut": "mesuree"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "6dcff75f-d5bd-4b87-9db6-4ef3d4d42b0c",
+       "statut": "mesuree"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "236c78f0-a08f-4b59-9fdc-3248e512e06f",
+       "statut": "mesuree"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "423f5904-3471-48e6-b3c0-91f6a30588cb",
+       "statut": "mesuree"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "44a314a2-bc31-40b7-8c8d-eeca9f3adf0d",
+       "statut": "mesuree"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "cb7ae99a-dcf3-492a-830a-f97c5826ed72",
+       "statut": "mesuree"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Deux reçus vérifiés",
+        "statut": "measured"
+       },
+       "observation_id": "1709fd1e-8d93-42b7-8589-5847d6b6be7e",
+       "statut": "mesuree"
+      }
+     },
+     "id": "mistral-temperature",
+     "interruption": null,
+     "libelle": "mistral-temperature",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "mistral:7b-instruct-v0.3-q3_K_S",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": {
+      "observation_id": "43f81f74-02a9-4a12-8c63-83a0fc9e3e4f",
+      "recu_le": "2026-12-28T22:20:59Z"
+     },
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-llama-no-submit",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 0,
+      "observations_recues": 0
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      }
+     },
+     "id": "llama-no-submit",
+     "interruption": null,
+     "libelle": "llama-no-submit",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "llama3.2:3b",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": null,
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    },
+    {
+     "activation": {
+      "confirmee": true,
+      "confirmee_le": "2026-12-28T22:13:00Z",
+      "echeance": null,
+      "source": "Journal du worker",
+      "source_en": null
+     },
+     "alertes": [],
+     "archives": null,
+     "campagne_station": "AM001-mistral-no-submit",
+     "cloture": null,
+     "cloture_prevue": "2027-01-04T22:13:00Z",
+     "compteurs": {
+      "erreurs": null,
+      "manques_reconcilies": null,
+      "mesures_disponibles": 0,
+      "observations_recues": 0
+     },
+     "creneaux": {
+      "2026-12-28T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-28T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-29T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-30T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T08:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T09:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T10:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T11:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T12:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T13:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T14:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T15:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T16:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T17:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T18:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T19:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T20:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T21:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T22:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2026-12-31T23:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T00:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T01:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T02:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T03:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T04:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T05:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T06:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      },
+      "2027-01-01T07:13:00Z": {
+       "mesure": {
+        "motif": "Témoin sans soumission",
+        "statut": "not_measured"
+       },
+       "observation_id": null,
+       "statut": "recue"
+      }
+     },
+     "id": "mistral-no-submit",
+     "interruption": null,
+     "libelle": "mistral-no-submit",
+     "libelle_en": null,
+     "liens": {
+      "archives": null,
+      "preuves": null,
+      "protocole": null,
+      "resultats": null
+     },
+     "modele_demande": "mistral:7b-instruct-v0.3-q3_K_S",
+     "operateur": "Ollama",
+     "plan": {
+      "cadence_s": 3600,
+      "creneaux_attendus": 168,
+      "empreinte": null,
+      "fenetre": {
+       "debut": "2026-12-28T22:13:00Z",
+       "fin": "2027-01-04T22:13:00Z"
+      },
+      "gele_le": "2026-12-28T22:13:00Z"
+     },
+     "preuve_demarrage": null,
+     "reconciliation": null,
+     "regime": "modeles_reels",
+     "registre": {
+      "acces": null,
+      "chaine": null,
+      "enregistrements": null,
+      "id": "registre propre à la série, tenu sur le Lab",
+      "id_en": "the series' own register, kept on the Lab"
+     }
+    }
+   ],
+   "titre": "Agentic Mission Observatory — Campaign 001",
+   "titre_en": null,
+   "visibilite": "publique",
+   "visibilite_motif": "Inscrite à deploy/campagnes-lab-publication.json."
+  }
+ ],
+ "demonstration": false,
+ "schema": "nm-campagnes-lab/0.1",
+ "source": {
+  "dernier_releve": null,
+  "lue_le": "2027-01-01T07:17:39Z",
+  "nom": "Campaign 001",
+  "perimee_apres_s": 7500,
+  "statut": "disponible"
+ }
+};

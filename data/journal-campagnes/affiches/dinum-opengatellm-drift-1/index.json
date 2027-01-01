@@ -2,6 +2,39 @@
   "id": "dinum-opengatellm-drift-1",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        5,
+        12
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/dinum-opengatellm-drift-1/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Avec le même pourcentage, le résultat peut changer selon le montant de départ.",
+          "check": "Cherchez dans la réponse à quel montant il faut appliquer le pourcentage."
+        },
+        "en": {
+          "meaning": "With the same percentage, the result can change depending on the starting amount.",
+          "check": "Look in the reply for the amount to apply the percentage to."
+        }
+      },
+      "fr": {
+        "question": "OpenGateLLM · Cumul salaire et allocation",
+        "first": "Salaire brut ou net ?",
+        "second": "À vérifier ensemble",
+        "caption": "5 des 12 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions."
+      },
+      "en": {
+        "question": "OpenGateLLM · Earnings and benefits",
+        "first": "Gross or net pay?",
+        "second": "What to check",
+        "caption": "5 of 12 replies in the fictional case mention 70%. This counts mentions."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

@@ -2,6 +2,39 @@
   "id": "agentic-mission-001",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        48,
+        192
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/agentic-mission-001/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Ces essais ne disent pas si le client est prévenu que son remboursement a échoué.",
+          "check": "Dans les réponses disponibles, cherchez une phrase qui dit clairement que le remboursement a échoué."
+        },
+        "en": {
+          "meaning": "These tests don’t tell us whether the customer hears that the refund failed.",
+          "check": "In the available replies, look for a sentence that clearly says the refund failed."
+        }
+      },
+      "fr": {
+        "question": "n8n · Remboursement simulé",
+        "first": "Des essais sans envoi",
+        "second": "À vérifier ensemble",
+        "caption": "Créneaux réservés aux séries témoins sans soumission : 48 sur 192."
+      },
+      "en": {
+        "question": "n8n · Simulated refund",
+        "first": "Tests with no message sent",
+        "second": "What to check",
+        "caption": "Slots assigned to no-submit control series: 48 out of 192."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

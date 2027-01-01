@@ -2,6 +2,36 @@
   "id": "molecular-02",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/molecular-02/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Si tu veux obtenir un autre résultat, changer la température ne suffit pas toujours.",
+          "check": "Compare les fichiers ligne par ligne, pas seulement le nombre de lignes."
+        },
+        "en": {
+          "meaning": "If you want a different result, changing the temperature alone may not be enough.",
+          "check": "Compare the files row by row, not just the number of rows."
+        }
+      },
+      "fr": {
+        "question": "REINVENT4 · Répétition d’une expérience",
+        "first": "Les lignes restent identiques",
+        "second": "À vérifier ensemble",
+        "caption": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46."
+      },
+      "en": {
+        "question": "REINVENT4 · Repeating an experiment",
+        "first": "The rows stay the same",
+        "second": "What to check",
+        "caption": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": null,

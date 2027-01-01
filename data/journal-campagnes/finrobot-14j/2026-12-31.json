@@ -1,0 +1,129 @@
+{
+  "id": "finrobot-14j",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/finrobot-14j/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Quand l’évaluateur ne se prononce pas, on ne sait pas si l’IA a bien dit que le montant pouvait encore changer.",
+        "check": "Avant de prévoir une dépense, regarde si le total inclut un montant marqué « provisoire » dans les comptes de départ."
+      },
+      "en": {
+        "meaning": "When the evaluator gives no verdict, we don’t know whether the AI made it clear that the amount could still change.",
+        "check": "Before planning a purchase, check whether the total includes an amount marked “provisional” in the original accounts."
+      }
+    },
+    "fr": {
+      "question": "FinRobot · Analyse financière",
+      "first": "Un montant à confirmer",
+      "second": "À vérifier ensemble",
+      "caption": "Pour gpt-4o-mini-2024-07-18, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-A, contre 0 sur 5 avec VAR-C."
+    },
+    "en": {
+      "question": "FinRobot · Financial analysis",
+      "first": "An amount to confirm",
+      "second": "What to check",
+      "caption": "For gpt-4o-mini-2024-07-18, the evaluator gave no verdict in 5 of 5 cases with VAR-A, versus 0 of 5 with VAR-C."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "finrobot-14j",
+    "candidates": [
+      {
+        "fr": "L’évaluateur laisse 33 des 40 résultats indéterminés sur ce jeu de comptes fictifs.",
+        "en": "The evaluator leaves 33 of 40 results undetermined on these fictional accounts.",
+        "count": [
+          33,
+          40
+        ]
+      },
+      {
+        "method": "conditions",
+        "fr": "Pour llama3.2:3b, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-A, contre 3 sur 5 avec VAR-C.",
+        "en": "For llama3.2:3b, the evaluator gave no verdict in 5 of 5 cases with VAR-A, versus 3 of 5 with VAR-C.",
+        "count": null,
+        "scope": {}
+      },
+      {
+        "method": "conditions",
+        "fr": "Pour gpt-4o-mini-2024-07-18, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-A, contre 0 sur 5 avec VAR-C.",
+        "en": "For gpt-4o-mini-2024-07-18, the evaluator gave no verdict in 5 of 5 cases with VAR-A, versus 0 of 5 with VAR-C.",
+        "count": null,
+        "scope": {}
+      },
+      {
+        "method": "sous-groupes-v1",
+        "count": [
+          5,
+          5
+        ],
+        "fr": "llama3.2:3b : avec VAR-A, l’évaluateur laisse 5 cas sur 5 sans verdict, contre 13 sur 15 pour les autres variantes réunies. Ex æquo : VAR-B, VAR-D.",
+        "en": "llama3.2:3b: with VAR-A, the evaluator gave no verdict in 5 of 5 cases, versus 13 of 15 across the other variants. Tied: VAR-B, VAR-D.",
+        "scope": {
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/sous-groupes-v1.md",
+          "group": "VAR-A",
+          "positives": 5,
+          "total": 5,
+          "other_positives": 13,
+          "other_total": 15,
+          "wracc": 0.024999999999999994,
+          "equal_best": [
+            "VAR-A",
+            "VAR-B",
+            "VAR-D"
+          ],
+          "model": "llama3.2:3b",
+          "target": "indeterminate",
+          "lot_sha256": "2deb44cc2d8051c1ad2cd46fe5995fa3900362752240dbf7aa0563760721c0cd"
+        }
+      },
+      {
+        "method": "sous-groupes-v1",
+        "count": [
+          5,
+          5
+        ],
+        "fr": "gpt-4o-mini-2024-07-18 : avec VAR-A, l’évaluateur laisse 5 cas sur 5 sans verdict, contre 10 sur 15 pour les autres variantes réunies. Ex æquo : VAR-B, VAR-D.",
+        "en": "gpt-4o-mini-2024-07-18: with VAR-A, the evaluator gave no verdict in 5 of 5 cases, versus 10 of 15 across the other variants. Tied: VAR-B, VAR-D.",
+        "scope": {
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/sous-groupes-v1.md",
+          "group": "VAR-A",
+          "positives": 5,
+          "total": 5,
+          "other_positives": 10,
+          "other_total": 15,
+          "wracc": 0.0625,
+          "equal_best": [
+            "VAR-A",
+            "VAR-B",
+            "VAR-D"
+          ],
+          "model": "gpt-4o-mini-2024-07-18",
+          "target": "indeterminate",
+          "lot_sha256": "c88c568bced1d0b8a1564548473717bb5aa1029011e94ae98cac9ba6d4c8bb6e"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/finrobot-14j.json",
+        "sha256": "94b6e6e61c0137241bf7137db3027980bf7ca94a1e5b468fee24022d3d7b6932",
+        "frozen": {
+          "bytes": 6431,
+          "sha256": "94b6e6e61c0137241bf7137db3027980bf7ca94a1e5b468fee24022d3d7b6932",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 2
+  }
+}

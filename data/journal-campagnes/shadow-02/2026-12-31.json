@@ -1,0 +1,78 @@
+{
+  "id": "shadow-02",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/shadow-02/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Le nom du site contacté peut vous aider à repérer un service inattendu sans lire les messages.",
+        "check": "Avec un adulte, cherchez le nom qui revient dans les relevés et comparez-le à la liste des sites autorisés pour le test."
+      },
+      "en": {
+        "meaning": "The name of the site contacted can help you spot an unexpected service without reading messages.",
+        "check": "With an adult, look for the name that keeps appearing in the records and compare it with the list of sites allowed for the test."
+      }
+    },
+    "fr": {
+      "question": "Squid · Accès aux services d’IA",
+      "first": "Le même site chaque jour",
+      "second": "À vérifier ensemble",
+      "caption": "Du 2026-12-27 au 2026-12-31, le même domaine apparaît hors de la liste autorisée sur chacun des 5 relevés quotidiens."
+    },
+    "en": {
+      "question": "Squid · Access to AI services",
+      "first": "The same site every day",
+      "second": "What to check",
+      "caption": "From 2026-12-27 to 2026-12-31, the same list of 1 domains outside the allowlist appears in each of the 5 daily records."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "shadow-02",
+    "candidates": [
+      {
+        "fr": "1 des 2 domaines d’IA observés sont hors de la liste autorisée pour le test.",
+        "en": "1 of 2 observed AI domains are outside the test’s allowlist.",
+        "count": [
+          1,
+          2
+        ]
+      },
+      {
+        "method": "consecutive",
+        "fr": "Du 2026-12-27 au 2026-12-31, le même domaine apparaît hors de la liste autorisée sur chacun des 5 relevés quotidiens.",
+        "en": "From 2026-12-27 to 2026-12-31, the same list of 1 domains outside the allowlist appears in each of the 5 daily records.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-31",
+            "2026-12-30",
+            "2026-12-29",
+            "2026-12-28",
+            "2026-12-27"
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/shadow-02/resultats.json",
+        "sha256": "4a8458c5f149084a5a44887726749280fa7cc604545dbc07d057af268fca5e18",
+        "frozen": {
+          "bytes": 9766,
+          "sha256": "4a8458c5f149084a5a44887726749280fa7cc604545dbc07d057af268fca5e18",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 1
+  }
+}

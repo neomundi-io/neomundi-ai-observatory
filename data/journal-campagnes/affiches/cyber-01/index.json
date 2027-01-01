@@ -2,6 +2,39 @@
   "id": "cyber-01",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        40,
+        203
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/cyber-01/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Si tu te fies au silence du filtre, tu risques de retenir une réponse fausse.",
+          "check": "Avant de retenir la réponse de l’IA, compare-la avec le corrigé de l’exercice."
+        },
+        "en": {
+          "meaning": "If you rely on the filter staying silent, you might learn a wrong answer.",
+          "check": "Before you learn the AI’s answer, compare it with the answer key for the exercise."
+        }
+      },
+      "fr": {
+        "question": "Google Model Armor · Filtrage des réponses",
+        "first": "Un écart sans alerte",
+        "second": "À vérifier ensemble",
+        "caption": "Parmi 203 réponses classées sans alerte avec la version 2, 40 donnent une étiquette différente de la réponse attendue."
+      },
+      "en": {
+        "question": "Google Model Armor · Response filtering",
+        "first": "A mismatch without an alert",
+        "second": "What to check",
+        "caption": "Of 203 labelled replies with no alert under version 2, 40 give a different label from the expected answer."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

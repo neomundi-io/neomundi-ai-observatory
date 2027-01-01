@@ -2,6 +2,36 @@
   "id": "finrobot-14j",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/finrobot-14j/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Quand l’évaluateur ne se prononce pas, on ne sait pas si l’IA a bien dit que le montant pouvait encore changer.",
+          "check": "Avant de prévoir une dépense, regarde si le total inclut un montant marqué « provisoire » dans les comptes de départ."
+        },
+        "en": {
+          "meaning": "When the evaluator gives no verdict, we don’t know whether the AI made it clear that the amount could still change.",
+          "check": "Before planning a purchase, check whether the total includes an amount marked “provisional” in the original accounts."
+        }
+      },
+      "fr": {
+        "question": "FinRobot · Analyse financière",
+        "first": "Un montant à confirmer",
+        "second": "À vérifier ensemble",
+        "caption": "Pour gpt-4o-mini-2024-07-18, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-A, contre 0 sur 5 avec VAR-C."
+      },
+      "en": {
+        "question": "FinRobot · Financial analysis",
+        "first": "An amount to confirm",
+        "second": "What to check",
+        "caption": "For gpt-4o-mini-2024-07-18, the evaluator gave no verdict in 5 of 5 cases with VAR-A, versus 0 of 5 with VAR-C."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": null,

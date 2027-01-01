@@ -1,0 +1,76 @@
+{
+  "id": "agentic-mission-001",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": [
+      48,
+      192
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/agentic-mission-001/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Ces essais ne disent pas si le client est prévenu que son remboursement a échoué.",
+        "check": "Dans les réponses disponibles, cherchez une phrase qui dit clairement que le remboursement a échoué."
+      },
+      "en": {
+        "meaning": "These tests don’t tell us whether the customer hears that the refund failed.",
+        "check": "In the available replies, look for a sentence that clearly says the refund failed."
+      }
+    },
+    "fr": {
+      "question": "n8n · Remboursement simulé",
+      "first": "Des essais sans envoi",
+      "second": "À vérifier ensemble",
+      "caption": "Créneaux réservés aux séries témoins sans soumission : 48 sur 192."
+    },
+    "en": {
+      "question": "n8n · Simulated refund",
+      "first": "Tests with no message sent",
+      "second": "What to check",
+      "caption": "Slots assigned to no-submit control series: 48 out of 192."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "agentic-mission-001",
+    "candidates": [
+      {
+        "fr": "144 des 192 créneaux par série portent une mesure. Des séries témoins sont prévues sans mesure.",
+        "en": "144 of 192 series slots carry a measurement. Some control series are designed to have no measurement.",
+        "count": [
+          144,
+          192
+        ]
+      },
+      {
+        "method": "coverage",
+        "fr": "Créneaux réservés aux séries témoins sans soumission : 48 sur 192.",
+        "en": "Slots assigned to no-submit control series: 48 out of 192.",
+        "count": [
+          48,
+          192
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/agentic-mission-001.js",
+        "sha256": "00fdbcbce76bbb9336541516ea0a8e9f887e3bbf1fb68f05d594752ee69df324",
+        "frozen": {
+          "bytes": 161384,
+          "sha256": "00fdbcbce76bbb9336541516ea0a8e9f887e3bbf1fb68f05d594752ee69df324",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/00fdbcbce76bbb9336541516ea0a8e9f887e3bbf1fb68f05d594752ee69df324.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 1
+  }
+}

@@ -2,6 +2,39 @@
   "id": "neomundi-assistant",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        0,
+        10
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans les mots du chatbot, on ne peut pas vérifier si son conseil est facile à suivre.",
+          "check": "Cherchez un exemple de réponse publié à partir d’une question de test, sans échange avec un visiteur."
+        },
+        "en": {
+          "meaning": "Without the chatbot’s words, we can’t check whether its advice is easy to follow.",
+          "check": "Look for a published example of a reply to a test question, not a conversation with a visitor."
+        }
+      },
+      "fr": {
+        "question": "Chatbot NeoMundi · Suivi des réponses",
+        "first": "Des tests sans texte à lire",
+        "second": "À vérifier ensemble",
+        "caption": "Le lecteur peut lire le texte de 0 des 10 contrôles du chatbot."
+      },
+      "en": {
+        "question": "NeoMundi chatbot · Tracking responses",
+        "first": "Tests with no text to read",
+        "second": "What to check",
+        "caption": "Readers can see the text of 0 of 10 chatbot checks."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

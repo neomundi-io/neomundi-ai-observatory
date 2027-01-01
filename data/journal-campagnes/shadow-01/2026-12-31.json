@@ -1,0 +1,88 @@
+{
+  "id": "shadow-01",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/shadow-01/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Si le rapport change, c’est peut-être parce que les règles ont changé, pas parce que quelqu’un s’est connecté à nouveau.",
+        "check": "Avant de comparer les rapports, regarde quelles autorisations étaient en place pour chacun."
+      },
+      "en": {
+        "meaning": "If the report changes, it may be because the rules changed, not because someone connected again.",
+        "check": "Before comparing the reports, check which permissions were in place for each one."
+      }
+    },
+    "fr": {
+      "question": "Squid, Cloudflare, Palo Alto, Defender et Netskope · Retrait d’une autorisation",
+      "first": "Le même écart chaque jour",
+      "second": "À vérifier ensemble",
+      "caption": "Du 2026-12-27 au 2026-12-31, le classement change dans 3 des 6 rapports simulés sur chacun des 5 relevés quotidiens."
+    },
+    "en": {
+      "question": "Squid, Cloudflare, Palo Alto, Defender and Netskope · Removing an authorization",
+      "first": "The same gap each day",
+      "second": "What to check",
+      "caption": "From 2026-12-27 to 2026-12-31, classification changes in 3 of 6 simulated reports in each of the 5 daily records."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "shadow-01",
+    "candidates": [
+      {
+        "fr": "Dans la simulation, 3 rapports sur 6 changent de classement quand on retire une autorisation.",
+        "en": "In the simulation, 3 of 6 reports change classification when permission is removed.",
+        "count": [
+          3,
+          6
+        ]
+      },
+      {
+        "method": "consecutive",
+        "fr": "Du 2026-12-27 au 2026-12-31, le classement change dans 3 des 6 rapports simulés sur chacun des 5 relevés quotidiens.",
+        "en": "From 2026-12-27 to 2026-12-31, classification changes in 3 of 6 simulated reports in each of the 5 daily records.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-31",
+            "2026-12-30",
+            "2026-12-29",
+            "2026-12-28",
+            "2026-12-27"
+          ]
+        }
+      },
+      {
+        "method": "coverage",
+        "fr": "Exemples contenant au moins une entrée illisible : 5 sur 6.",
+        "en": "Samples containing at least one unreadable entry: 5 out of 6.",
+        "count": [
+          5,
+          6
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/shadow-01/resultats.json",
+        "sha256": "fd6d2996c133ccaa1e69a34c5530232be78b0599e0ab034cd3085d33a05445ec",
+        "frozen": {
+          "bytes": 16400,
+          "sha256": "fd6d2996c133ccaa1e69a34c5530232be78b0599e0ab034cd3085d33a05445ec",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 1
+  }
+}

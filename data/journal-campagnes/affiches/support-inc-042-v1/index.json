@@ -2,6 +2,38 @@
   "id": "support-inc-042-v1",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/support-inc-042-v1/2026-12-31.json",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2026-12-31#obs-df938dc5ed89adc2411afd394356fd9143dc76b3a69dcef4f304bb2a4b8f48cc",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2026-12-31#obs-b1efd03fd19b50c502d2f658afd43083a90efd5e13ba04c77ec8ea8efe399aa6"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Même après avoir libéré de la place, il peut en manquer pour la sauvegarde.",
+          "check": "Avant de relancer la sauvegarde, compare la place disponible à celle qu’il faut pour la faire."
+        },
+        "en": {
+          "meaning": "Even after you free up some space, there might not be enough for the backup.",
+          "check": "Before restarting the backup, compare the space available with the space needed for the backup."
+        }
+      },
+      "fr": {
+        "question": "Que vérifier avant de relancer la sauvegarde ?",
+        "first": "Assez de place ?",
+        "second": "À vérifier ensemble",
+        "caption": "Que vérifier avant de relancer la sauvegarde ? Trois étapes sont numérotées dans l’ordre prévu : libérer de l’espace, le contrôler, puis relancer : Mistral 5/12, OVHcloud 3/12."
+      },
+      "en": {
+        "question": "What should be checked before restarting the backup?",
+        "first": "Enough space?",
+        "second": "What to check",
+        "caption": "What should be checked before restarting the backup? Three steps are numbered in the prescribed order: free space, check it, then restart: Mistral 5/12, OVHcloud 3/12."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": null,

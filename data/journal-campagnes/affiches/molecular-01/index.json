@@ -2,6 +2,39 @@
   "id": "molecular-01",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        3,
+        3
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/molecular-01/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans le nombre de départ, tu risques d’obtenir un autre tirage en refaisant l’expérience.",
+          "check": "Cherche dans les réglages du dossier le nombre de départ du tirage au sort."
+        },
+        "en": {
+          "meaning": "Without the starting number, you might get a different draw when you repeat the experiment.",
+          "check": "Look in the recorded settings for the starting number used for the random draw."
+        }
+      },
+      "fr": {
+        "question": "REINVENT4 · Relecture d’une archive",
+        "first": "Refaire le même tirage",
+        "second": "À vérifier ensemble",
+        "caption": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque."
+      },
+      "en": {
+        "question": "REINVENT4 · Reviewing an archived experiment",
+        "first": "Repeating the same draw",
+        "second": "What to check",
+        "caption": "In 3 of 3 historical records checked, the number used to seed randomness is missing."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [

@@ -1,0 +1,76 @@
+{
+  "id": "specbridge-industrial-risk-v2",
+  "day": {
+    "date": "2026-12-31",
+    "status": "observed",
+    "count": [
+      216,
+      216
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/specbridge-industrial-risk-v2/2026-12-31.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Avant d’acheter la pièce, vous pouvez demander à un auditeur de vérifier si elle convient à votre modèle.",
+        "check": "Repérez le document cité sur la fiche et demandez à un auditeur d’y chercher votre modèle."
+      },
+      "en": {
+        "meaning": "Before buying the part, you can ask an auditor to check whether it fits your model.",
+        "check": "Find the document named in the record and ask an auditor to look for your model in it."
+      }
+    },
+    "fr": {
+      "question": "SpecBridge · Pièces de remplacement",
+      "first": "Des sources pour les auditeurs",
+      "second": "À vérifier ensemble",
+      "caption": "216 des 216 fiches indiquent une source documentaire. Les textes tiers complets sont réservés aux auditeurs."
+    },
+    "en": {
+      "question": "SpecBridge · Replacement parts",
+      "first": "Sources for auditors",
+      "second": "What to check",
+      "caption": "216 of 216 records identify a document source. Full third-party texts are restricted to auditors."
+    }
+  },
+  "evidence": {
+    "day": "2026-12-31",
+    "campaign": "specbridge-industrial-risk-v2",
+    "candidates": [
+      {
+        "fr": "216 des 216 fiches indiquent une source documentaire. Les textes tiers complets sont réservés aux auditeurs.",
+        "en": "216 of 216 records identify a document source. Full third-party texts are restricted to auditors.",
+        "count": [
+          216,
+          216
+        ]
+      },
+      {
+        "method": "coverage",
+        "fr": "Fiches dont l’exécution porte le statut « ok » : 216 sur 216.",
+        "en": "Records with execution status “ok”: 216 out of 216.",
+        "count": [
+          216,
+          216
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/specbridge/resultats.json",
+        "sha256": "3d7f491f48445fc93a0295ef7701917874fb9a98d045e2b592a23ef2629f6ed9",
+        "frozen": {
+          "bytes": 1747015,
+          "sha256": "3d7f491f48445fc93a0295ef7701917874fb9a98d045e2b592a23ef2629f6ed9",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/3d7f491f48445fc93a0295ef7701917874fb9a98d045e2b592a23ef2629f6ed9.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

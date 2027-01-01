@@ -2,6 +2,39 @@
   "id": "ia-services-publics-v1",
   "days": [
     {
+      "date": "2026-12-31",
+      "status": "observed",
+      "count": [
+        0,
+        24
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/ia-services-publics-v1/2026-12-31.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans le numéro du formulaire, tu risques de le confondre avec un autre.",
+          "check": "Compare le numéro du formulaire avec celui indiqué sur le site officiel de la Caf."
+        },
+        "en": {
+          "meaning": "Without the form number, you might mistake it for another form.",
+          "check": "Compare the form number with the one listed on the official Caf website."
+        }
+      },
+      "fr": {
+        "question": "OpenGateLLM · Démarches administratives",
+        "first": "RSA : repérer le bon formulaire",
+        "second": "À vérifier ensemble",
+        "caption": "Le numéro de formulaire attendu apparaît dans 0 des 24 réponses au cas RSA fictif."
+      },
+      "en": {
+        "question": "OpenGateLLM · Administrative procedures",
+        "first": "RSA: finding the right form",
+        "second": "What to check",
+        "caption": "The expected form number appears in 0 of 24 replies about the fictional RSA case."
+      }
+    },
+    {
       "date": "2026-12-30",
       "status": "observed",
       "count": [
