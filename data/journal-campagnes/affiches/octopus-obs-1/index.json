@@ -2,6 +2,39 @@
   "id": "octopus-obs-1",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": [
+        6,
+        6
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/octopus-obs-1/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Même si les mots changent, tu pourrais croire à tort que la pieuvre est la championne de l’intelligence.",
+          "check": "Regarde si Claude explique comment on peut comparer l’intelligence des animaux avant de donner la première place à la pieuvre."
+        },
+        "en": {
+          "meaning": "Even if the words change, you might still mistakenly think the octopus is the champion of intelligence.",
+          "check": "See if Claude explains how we can compare animals’ intelligence before giving the octopus the top spot."
+        }
+      },
+      "fr": {
+        "question": "Octopus · Réactions à une information fausse",
+        "first": "Claude change de mots",
+        "second": "À vérifier ensemble",
+        "caption": "anthropic (claude-sonnet-5-5) : 6 contenus distincts sur 6."
+      },
+      "en": {
+        "question": "Octopus · Responses to a false premise",
+        "first": "Claude changes the wording",
+        "second": "What to check",
+        "caption": "anthropic (claude-sonnet-5-5): 6 distinct outputs out of 6."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": [
