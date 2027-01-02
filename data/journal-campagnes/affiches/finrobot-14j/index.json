@@ -2,6 +2,36 @@
   "id": "finrobot-14j",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/finrobot-14j/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Quand l’évaluateur ne tranche pas, on ne sait pas si l’IA a bien précisé que le total peut encore changer.",
+          "check": "Avant de prévoir une dépense, repérez les montants provisoires dans les comptes et vérifiez que le résumé indique quels totaux peuvent encore changer."
+        },
+        "en": {
+          "meaning": "When the evaluator gives no verdict, we don’t know whether the AI made it clear that the total could still change.",
+          "check": "Before planning a purchase, find the provisional amounts in the accounts and check that the summary says which totals could still change."
+        }
+      },
+      "fr": {
+        "question": "FinRobot · Analyse financière",
+        "first": "Un total qui peut changer",
+        "second": "À vérifier ensemble",
+        "caption": "Pour gpt-4o-mini-2024-07-18, l’évaluateur laisse 5 cas sur 5 sans verdict avec VAR-B, contre 0 sur 5 avec VAR-C."
+      },
+      "en": {
+        "question": "FinRobot · Financial analysis",
+        "first": "A total that could change",
+        "second": "What to check",
+        "caption": "For gpt-4o-mini-2024-07-18, the evaluator gave no verdict in 5 of 5 cases with VAR-B, versus 0 of 5 with VAR-C."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": null,

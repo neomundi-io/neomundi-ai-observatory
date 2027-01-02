@@ -2,6 +2,39 @@
   "id": "neomundi-assistant",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": [
+        10,
+        10
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans les mots du chatbot, tu ne peux pas savoir si son conseil convient à ta situation.",
+          "check": "Avec un adulte, regarde si la fiche du test montre le texte de la réponse ou seulement un code."
+        },
+        "en": {
+          "meaning": "Without the chatbot’s words, you can’t tell whether its advice fits your situation.",
+          "check": "With an adult, check whether the test record shows the text of the reply or just a code."
+        }
+      },
+      "fr": {
+        "question": "Chatbot NeoMundi · Suivi des réponses",
+        "first": "Un code à la place des mots",
+        "second": "À vérifier ensemble",
+        "caption": "Contrôles dont seule l’empreinte de réponse est visible : 10 sur 10."
+      },
+      "en": {
+        "question": "NeoMundi chatbot · Tracking responses",
+        "first": "A code instead of words",
+        "second": "What to check",
+        "caption": "Checks showing a response fingerprint without readable text: 10 out of 10."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": [

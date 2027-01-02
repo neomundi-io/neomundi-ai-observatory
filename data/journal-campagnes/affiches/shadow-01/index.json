@@ -2,6 +2,36 @@
   "id": "shadow-01",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-01/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Un rapport différent ne veut pas forcément dire que tu as fait autre chose en ligne.",
+          "check": "Avant de comparer les rapports, vérifie avec un adulte si les mêmes autorisations étaient accordées."
+        },
+        "en": {
+          "meaning": "A different report doesn’t necessarily mean you did anything different online.",
+          "check": "Before comparing the reports, check with an adult whether the same permissions were granted."
+        }
+      },
+      "fr": {
+        "question": "Squid, Cloudflare, Palo Alto, Defender et Netskope · Retrait d’une autorisation",
+        "first": "L’effet du retrait se répète",
+        "second": "À vérifier ensemble",
+        "caption": "Du 2026-12-27 au 2027-01-01, le classement change dans 3 des 6 rapports simulés sur chacun des 6 relevés quotidiens."
+      },
+      "en": {
+        "question": "Squid, Cloudflare, Palo Alto, Defender and Netskope · Removing an authorization",
+        "first": "The effect of removal repeats",
+        "second": "What to check",
+        "caption": "From 2026-12-27 to 2027-01-01, classification changes in 3 of 6 simulated reports in each of the 6 daily records."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": null,

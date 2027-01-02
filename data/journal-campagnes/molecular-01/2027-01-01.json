@@ -1,0 +1,76 @@
+{
+  "id": "molecular-01",
+  "day": {
+    "date": "2027-01-01",
+    "status": "observed",
+    "count": [
+      3,
+      3
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/molecular-01/2027-01-01.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Sans ce nombre, tu pourrais obtenir un tirage différent même si tu gardes les autres réglages.",
+        "check": "Dans les réglages du dossier, cherche un nombre à côté du mot « graine » ou « seed »."
+      },
+      "en": {
+        "meaning": "Without this number, you might get a different draw even if you keep the other settings the same.",
+        "check": "Look through the settings in the record for a number next to the word “seed” or “graine”."
+      }
+    },
+    "fr": {
+      "question": "REINVENT4 · Relecture d’une archive",
+      "first": "La graine du tirage",
+      "second": "À vérifier ensemble",
+      "caption": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque."
+    },
+    "en": {
+      "question": "REINVENT4 · Reviewing an archived experiment",
+      "first": "The seed for the draw",
+      "second": "What to check",
+      "caption": "In 3 of 3 historical records checked, the number used to seed randomness is missing."
+    }
+  },
+  "evidence": {
+    "day": "2027-01-01",
+    "campaign": "molecular-01",
+    "candidates": [
+      {
+        "fr": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque.",
+        "en": "In 3 of 3 historical records checked, the number used to seed randomness is missing.",
+        "count": [
+          3,
+          3
+        ]
+      },
+      {
+        "method": "distinct",
+        "fr": "Fichiers historiques relus : 2 contenus distincts sur 3.",
+        "en": "Historical files reviewed: 2 distinct outputs out of 3.",
+        "count": [
+          2,
+          3
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/molecular-01/resultats.json",
+        "sha256": "9e24ecbb3ceb1db4f6b90665fdc7c198e0ffc2a0ade925f278c00e0baa5a6844",
+        "frozen": {
+          "bytes": 6398,
+          "sha256": "9e24ecbb3ceb1db4f6b90665fdc7c198e0ffc2a0ade925f278c00e0baa5a6844",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 0
+  }
+}

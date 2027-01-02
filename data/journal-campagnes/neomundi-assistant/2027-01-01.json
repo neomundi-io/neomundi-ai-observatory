@@ -1,0 +1,76 @@
+{
+  "id": "neomundi-assistant",
+  "day": {
+    "date": "2027-01-01",
+    "status": "observed",
+    "count": [
+      10,
+      10
+    ],
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/neomundi-assistant/2027-01-01.json"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Sans les mots du chatbot, tu ne peux pas savoir si son conseil convient à ta situation.",
+        "check": "Avec un adulte, regarde si la fiche du test montre le texte de la réponse ou seulement un code."
+      },
+      "en": {
+        "meaning": "Without the chatbot’s words, you can’t tell whether its advice fits your situation.",
+        "check": "With an adult, check whether the test record shows the text of the reply or just a code."
+      }
+    },
+    "fr": {
+      "question": "Chatbot NeoMundi · Suivi des réponses",
+      "first": "Un code à la place des mots",
+      "second": "À vérifier ensemble",
+      "caption": "Contrôles dont seule l’empreinte de réponse est visible : 10 sur 10."
+    },
+    "en": {
+      "question": "NeoMundi chatbot · Tracking responses",
+      "first": "A code instead of words",
+      "second": "What to check",
+      "caption": "Checks showing a response fingerprint without readable text: 10 out of 10."
+    }
+  },
+  "evidence": {
+    "day": "2027-01-01",
+    "campaign": "neomundi-assistant",
+    "candidates": [
+      {
+        "fr": "Le lecteur peut lire le texte de 0 des 10 contrôles du chatbot.",
+        "en": "Readers can see the text of 0 of 10 chatbot checks.",
+        "count": [
+          0,
+          10
+        ]
+      },
+      {
+        "method": "coverage",
+        "fr": "Contrôles dont seule l’empreinte de réponse est visible : 10 sur 10.",
+        "en": "Checks showing a response fingerprint without readable text: 10 out of 10.",
+        "count": [
+          10,
+          10
+        ],
+        "scope": {}
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://assistant.neomundi.io/static/ovhcloud-30j-controls.json",
+        "sha256": "f7b349041f34afe5a7f89428f3b90feb8525f4d73986772f9c3b00d64329f1d1",
+        "frozen": {
+          "bytes": 214042,
+          "sha256": "f7b349041f34afe5a7f89428f3b90feb8525f4d73986772f9c3b00d64329f1d1",
+          "access": "authorized",
+          "reason": "Rediffusion de la projection complète non qualifiée. Copie accessible à l’auditeur autorisé par son SHA-256."
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 1
+  }
+}

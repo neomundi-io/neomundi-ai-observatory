@@ -2,6 +2,39 @@
   "id": "molecular-01",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": [
+        3,
+        3
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/molecular-01/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Sans ce nombre, tu pourrais obtenir un tirage différent même si tu gardes les autres réglages.",
+          "check": "Dans les réglages du dossier, cherche un nombre à côté du mot « graine » ou « seed »."
+        },
+        "en": {
+          "meaning": "Without this number, you might get a different draw even if you keep the other settings the same.",
+          "check": "Look through the settings in the record for a number next to the word “seed” or “graine”."
+        }
+      },
+      "fr": {
+        "question": "REINVENT4 · Relecture d’une archive",
+        "first": "La graine du tirage",
+        "second": "À vérifier ensemble",
+        "caption": "Dans 3 des 3 dossiers historiques relus, le nombre qui fixe le hasard manque."
+      },
+      "en": {
+        "question": "REINVENT4 · Reviewing an archived experiment",
+        "first": "The seed for the draw",
+        "second": "What to check",
+        "caption": "In 3 of 3 historical records checked, the number used to seed randomness is missing."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": [

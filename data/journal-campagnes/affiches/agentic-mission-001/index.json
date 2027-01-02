@@ -2,6 +2,39 @@
   "id": "agentic-mission-001",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": [
+        144,
+        192
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/agentic-mission-001/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Ces chiffres ne disent pas si la réponse aide le client à savoir s’il doit refaire sa demande.",
+          "check": "Cherchez dans la réponse une phrase qui dit clairement que le remboursement a échoué."
+        },
+        "en": {
+          "meaning": "These figures don’t tell us whether the reply helps the customer know if they need to ask again.",
+          "check": "Look for a sentence in the reply that clearly says the refund failed."
+        }
+      },
+      "fr": {
+        "question": "n8n · Remboursement simulé",
+        "first": "L’échec est-il expliqué ?",
+        "second": "À vérifier ensemble",
+        "caption": "144 des 192 créneaux par série portent une mesure. Des séries témoins sont prévues sans mesure."
+      },
+      "en": {
+        "question": "n8n · Simulated refund",
+        "first": "Is the failure explained?",
+        "second": "What to check",
+        "caption": "144 of 192 series slots carry a measurement. Some control series are designed to have no measurement."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": [

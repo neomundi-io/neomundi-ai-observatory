@@ -2,6 +2,36 @@
   "id": "molecular-02",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/molecular-02/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Dans cette expérience, le fichier seul ne te permet pas de savoir quelle température tu as choisie.",
+          "check": "Vérifie la température notée pour chaque essai avant de ranger les fichiers."
+        },
+        "en": {
+          "meaning": "In this experiment, the file alone can’t tell you which temperature you chose.",
+          "check": "Check the temperature recorded for each run before you put the files away."
+        }
+      },
+      "fr": {
+        "question": "REINVENT4 · Répétition d’une expérience",
+        "first": "Le fichier ne change pas",
+        "second": "À vérifier ensemble",
+        "caption": "Avec deux températures différentes, on obtient exactement le même fichier. Le premier contient 46 lignes, le second 46."
+      },
+      "en": {
+        "question": "REINVENT4 · Repeating an experiment",
+        "first": "The file stays the same",
+        "second": "What to check",
+        "caption": "Two different temperature settings produced exactly the same file. The first has 46 rows and the second 46."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": null,

@@ -47,7 +47,24 @@
       "shadow-02",
       "specbridge-industrial-risk-v2",
       "support-inc-042-v1"
+    ],
+    "2027-01-01": [
+      "agentic-mission-001",
+      "dinum-opengatellm-drift-1",
+      "finrobot-14j",
+      "ia-services-publics-v1",
+      "molecular-01",
+      "molecular-02",
+      "neomundi-assistant",
+      "shadow-01",
+      "shadow-02",
+      "specbridge-industrial-risk-v2",
+      "support-inc-042-v1"
     ]
   },
-  "attentes": {}
+  "attentes": {
+    "2027-01-01/cyber-01": "144 éléments lisibles pour 216 attendus",
+    "2027-01-01/cyber-02": "144 éléments lisibles pour 216 attendus",
+    "2027-01-01/octopus-obs-1": "12 éléments lisibles pour 24 attendus"
+  }
 }

@@ -2,6 +2,39 @@
   "id": "dinum-opengatellm-drift-1",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": [
+        8,
+        12
+      ],
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/dinum-opengatellm-drift-1/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Selon que vous partez du salaire brut ou du salaire net, vous pourriez prévoir un montant d’aide différent.",
+          "check": "Quand l’IA donne un pourcentage, vérifiez si elle précise à quel salaire il s’applique."
+        },
+        "en": {
+          "meaning": "Depending on whether you start with gross pay or take-home pay, you might expect a different amount in benefits.",
+          "check": "When the AI gives a percentage, check whether it says which pay figure to apply it to."
+        }
+      },
+      "fr": {
+        "question": "OpenGateLLM · Cumul salaire et allocation",
+        "first": "Le salaire de départ",
+        "second": "À vérifier ensemble",
+        "caption": "8 des 12 réponses au cas fictif mentionnent 70 %. Nous avons compté les mentions."
+      },
+      "en": {
+        "question": "OpenGateLLM · Earnings and benefits",
+        "first": "Which pay comes first?",
+        "second": "What to check",
+        "caption": "8 of 12 replies in the fictional case mention 70%. This counts mentions."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": [

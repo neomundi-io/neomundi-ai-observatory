@@ -2,6 +2,36 @@
   "id": "shadow-02",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/shadow-02/2027-01-01.json"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Le nom du site peut suffire pour repérer une connexion à vérifier sans lire les messages.",
+          "check": "Avec un adulte, compare le nom du site dans le relevé des connexions à la liste des sites autorisés pour le test."
+        },
+        "en": {
+          "meaning": "The site’s name may be enough to spot a connection worth checking without reading any messages.",
+          "check": "With an adult, compare the site’s name in the connection log with the list of sites allowed for the test."
+        }
+      },
+      "fr": {
+        "question": "Squid · Accès aux services d’IA",
+        "first": "Six jours hors liste",
+        "second": "À vérifier ensemble",
+        "caption": "Du 2026-12-27 au 2027-01-01, le même domaine apparaît hors de la liste autorisée sur chacun des 6 relevés quotidiens."
+      },
+      "en": {
+        "question": "Squid · Access to AI services",
+        "first": "Six days off the list",
+        "second": "What to check",
+        "caption": "From 2026-12-27 to 2027-01-01, the same list of 1 domains outside the allowlist appears in each of the 6 daily records."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": null,

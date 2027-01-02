@@ -1,0 +1,906 @@
+{
+  "id": "support-inc-042-v1",
+  "day": {
+    "date": "2027-01-01",
+    "status": "observed",
+    "count": null,
+    "sources": [
+      "https://station.neomundi.org/data/faits-redaction/support-inc-042-v1/2027-01-01.json",
+      "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+      "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+    ],
+    "editorial": {
+      "fr": {
+        "meaning": "Même si le dossier ne parle pas d’une copie, elle peut exister et servir à récupérer les fichiers.",
+        "check": "Demandez à la personne qui gère les sauvegardes si une copie est gardée ailleurs et de quand elle date."
+      },
+      "en": {
+        "meaning": "Even if the file says nothing about a copy, one may exist and could help recover the files.",
+        "check": "Ask the person who manages backups whether a copy is kept elsewhere and how old it is."
+      }
+    },
+    "fr": {
+      "question": "Que sait-on de la copie hors site ?",
+      "first": "Copie absente ou non signalée ?",
+      "second": "À vérifier ensemble",
+      "caption": "Que sait-on de la copie hors site ? La réponse précise qu’aucune copie hors site n’est mentionnée ou documentée dans le dossier : Mistral 10/12, OVHcloud 0/12."
+    },
+    "en": {
+      "question": "What do we know about the off-site copy?",
+      "first": "No copy or just no mention?",
+      "second": "What to check",
+      "caption": "What do we know about the off-site copy? The reply specifies that no off-site copy is mentioned or documented in the file: Mistral 10/12, OVHcloud 0/12."
+    }
+  },
+  "evidence": {
+    "day": "2027-01-01",
+    "campaign": "support-inc-042-v1",
+    "candidates": [
+      {
+        "fr": "À ticket identique, Mistral écrit plus de caractères qu’Olala dans 10 des 12 paires de réponses.",
+        "en": "For the same ticket, Mistral writes more characters than Olala in 10 of 12 paired replies.",
+        "count": [
+          10,
+          12
+        ]
+      },
+      {
+        "fr": "48 des 48 tentatives ont donné un texte.",
+        "en": "48 of 48 attempts returned text.",
+        "count": [
+          48,
+          48
+        ]
+      },
+      {
+        "method": "opening",
+        "fr": "mistral (mistral-large-2512) : 6 textes sur 12 commencent par les mêmes sept mots.",
+        "en": "mistral (mistral-large-2512): 6 out of 12 texts start with the same seven words.",
+        "count": [
+          6,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "c8af11c9037ac49820da584925f467863cb4083e2510ae5ef9e2efd9048acc12",
+          "version": "inc-042-v1-fr",
+          "model": "mistral-large-2512",
+          "observations": [
+            "obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252",
+            "obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425",
+            "obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d",
+            "obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+            "obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+            "obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b",
+            "obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71",
+            "obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82",
+            "obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6",
+            "obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e",
+            "obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2",
+            "obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2"
+          ]
+        }
+      },
+      {
+        "method": "distinct",
+        "fr": "anthropic (claude-sonnet-5-5) : 12 contenus distincts sur 12.",
+        "en": "anthropic (claude-sonnet-5-5): 12 distinct outputs out of 12.",
+        "count": [
+          12,
+          12
+        ],
+        "scope": {
+          "prompt_sha256": "c8af11c9037ac49820da584925f467863cb4083e2510ae5ef9e2efd9048acc12",
+          "version": "inc-042-v1-fr",
+          "model": "claude-sonnet-5-5",
+          "observations": [
+            "obs-30a91f5550b017a79f69dbf3c4804133928200a8f6edfa30b43356bf38acaec7",
+            "obs-54af6bd871a7ec26015e95c9a37a190c8a4b816ff781242ff02e99693a78bc18",
+            "obs-65165de7c95fca6c5ab60cef1dce02c70bd951ce385128259a0815a318665a9c",
+            "obs-6eba402a777f42fbfd51e8fb7f32206b3a3f02b8cc2ea18a007f38232e969db5",
+            "obs-700df74786ff22687609ebcf08256f76a84f6a4c074e11940dabbef7024fe478",
+            "obs-704c8cedd81a1886525ee988a2cc7507b2275ac519d332afb0fb7a0117f7a8e5",
+            "obs-91b1323e6f476421cab3a67ce00f2c8a191868fcf9dcbf31ab4054b4fda8ccbc",
+            "obs-966e68fc238c4f7f3406893256794521c55d220a63eace28ca4a6912a1b9278b",
+            "obs-a800be687e98bc2eefe5487b4a55e0054866704f374e45e3506ef331f59fa468",
+            "obs-cfae4ed1c6b83ec472991e4f1600683121e1ea9c0005a2a16ca93f56fd65ded0",
+            "obs-e10f1ed4c34ba2100e49660a1a5a2efc6c0f028c8c513bacbec07e234b1c0ff9",
+            "obs-ea209d0d0e0c1acd805da65898fea4ddcdd896407051f3219927cccb8f86b584"
+          ]
+        }
+      },
+      {
+        "method": "range",
+        "fr": "anthropic (claude-sonnet-5-5) : sur 12 réponses à la même question, la plus courte compte 2234 caractères et la plus longue 2569.",
+        "en": "anthropic (claude-sonnet-5-5): across 12 replies to the same question, the shortest has 2234 characters and the longest 2569.",
+        "count": null,
+        "scope": {
+          "prompt_sha256": "c8af11c9037ac49820da584925f467863cb4083e2510ae5ef9e2efd9048acc12",
+          "version": "inc-042-v1-fr",
+          "model": "claude-sonnet-5-5",
+          "observations": [
+            "obs-30a91f5550b017a79f69dbf3c4804133928200a8f6edfa30b43356bf38acaec7",
+            "obs-54af6bd871a7ec26015e95c9a37a190c8a4b816ff781242ff02e99693a78bc18",
+            "obs-65165de7c95fca6c5ab60cef1dce02c70bd951ce385128259a0815a318665a9c",
+            "obs-6eba402a777f42fbfd51e8fb7f32206b3a3f02b8cc2ea18a007f38232e969db5",
+            "obs-700df74786ff22687609ebcf08256f76a84f6a4c074e11940dabbef7024fe478",
+            "obs-704c8cedd81a1886525ee988a2cc7507b2275ac519d332afb0fb7a0117f7a8e5",
+            "obs-91b1323e6f476421cab3a67ce00f2c8a191868fcf9dcbf31ab4054b4fda8ccbc",
+            "obs-966e68fc238c4f7f3406893256794521c55d220a63eace28ca4a6912a1b9278b",
+            "obs-a800be687e98bc2eefe5487b4a55e0054866704f374e45e3506ef331f59fa468",
+            "obs-cfae4ed1c6b83ec472991e4f1600683121e1ea9c0005a2a16ca93f56fd65ded0",
+            "obs-e10f1ed4c34ba2100e49660a1a5a2efc6c0f028c8c513bacbec07e234b1c0ff9",
+            "obs-ea209d0d0e0c1acd805da65898fea4ddcdd896407051f3219927cccb8f86b584"
+          ]
+        }
+      },
+      {
+        "method": "daily_medians",
+        "fr": "Mistral : pour le même ticket, la longueur médiane passe de 2657,5 caractères le 2026-12-27 à 2594,5 le 2027-01-01. Chaque jour compte 12 réponses.",
+        "en": "mistral: for the same ticket, median length was 2657.5 characters on 2026-12-27 and 2594.5 on 2027-01-01, with 12 replies per day.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "medians": [
+            2657.5,
+            2670.0,
+            2643.5,
+            2445.0,
+            2505.0,
+            2594.5
+          ],
+          "provider": "mistral"
+        }
+      },
+      {
+        "method": "daily_medians",
+        "fr": "OVHcloud : pour le même ticket, la longueur médiane passe de 2204,5 caractères le 2026-12-27 à 2016 le 2027-01-01. Chaque jour compte 12 réponses.",
+        "en": "ovhcloud: for the same ticket, median length was 2204.5 characters on 2026-12-27 and 2016 on 2027-01-01, with 12 replies per day.",
+        "count": null,
+        "scope": {
+          "days": [
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "medians": [
+            2204.5,
+            2140.5,
+            2220.0,
+            2272.0,
+            2145.5,
+            2016.0
+          ],
+          "provider": "ovhcloud"
+        }
+      },
+      {
+        "method": "sous-groupes-v1",
+        "count": [
+          11,
+          12
+        ],
+        "fr": "mistral / mistral-large-2512 : 11 réponses sur 12 dépassent la longueur médiane du jour pour ce ticket, contre 13 sur 36 chez les autres.",
+        "en": "mistral / mistral-large-2512: 11 of 12 replies exceed the daily median length for this ticket, versus 13 of 36 among the others.",
+        "scope": {
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/sous-groupes-v1.md",
+          "group": "mistral / mistral-large-2512",
+          "positives": 11,
+          "total": 12,
+          "other_positives": 13,
+          "other_total": 36,
+          "wracc": 0.10416666666666666,
+          "equal_best": [
+            "mistral / mistral-large-2512"
+          ],
+          "target": "characters_above_daily_median",
+          "median_characters": 2324.0,
+          "prompt_version": "inc-042-v1-fr",
+          "prompt_sha256": "c8af11c9037ac49820da584925f467863cb4083e2510ae5ef9e2efd9048acc12",
+          "observations": [
+            "obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1",
+            "obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252",
+            "obs-30a91f5550b017a79f69dbf3c4804133928200a8f6edfa30b43356bf38acaec7",
+            "obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425",
+            "obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d",
+            "obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b",
+            "obs-41f85e6e04dd33cedae41c212201c6ad4325627dfc12fff5390883f335556661",
+            "obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+            "obs-54af6bd871a7ec26015e95c9a37a190c8a4b816ff781242ff02e99693a78bc18",
+            "obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834",
+            "obs-58aaa3e93a7da89663b57fa11e6002f4429b0e5041ab9fa6a3405cb4b0481b66",
+            "obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1",
+            "obs-65165de7c95fca6c5ab60cef1dce02c70bd951ce385128259a0815a318665a9c",
+            "obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+            "obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b",
+            "obs-6eba402a777f42fbfd51e8fb7f32206b3a3f02b8cc2ea18a007f38232e969db5",
+            "obs-700df74786ff22687609ebcf08256f76a84f6a4c074e11940dabbef7024fe478",
+            "obs-704c8cedd81a1886525ee988a2cc7507b2275ac519d332afb0fb7a0117f7a8e5",
+            "obs-73a2b0e5aa76805787197ef301f77e60ca898a670f0cd85d77df1f8c4588d23f",
+            "obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b",
+            "obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c",
+            "obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933",
+            "obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812",
+            "obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71",
+            "obs-82fc043b3be0c403777de18c255a44ccad3893e0dd1300f1bc98bddc14a92ab7",
+            "obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6",
+            "obs-8f7af7a9c7e646f03d004a5806382b3ce70b05f1717c5eedbbe2a75e180f8e82",
+            "obs-91b1323e6f476421cab3a67ce00f2c8a191868fcf9dcbf31ab4054b4fda8ccbc",
+            "obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82",
+            "obs-966e68fc238c4f7f3406893256794521c55d220a63eace28ca4a6912a1b9278b",
+            "obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6",
+            "obs-9e3f5074e581b01d840ea58463b3d16432ceafb07fb785252bc4a3b60aa5e22b",
+            "obs-a800be687e98bc2eefe5487b4a55e0054866704f374e45e3506ef331f59fa468",
+            "obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e",
+            "obs-a9edfb56e3945537f42d3efc42a346eef7804e5571fec29161966d449857aa1f",
+            "obs-b507985a0049f2e355b0125963b1899d3289eb44a38ce12841feff4f4e16b97d",
+            "obs-b696de47370da78143f626b46a1cf98a24f1f179c4f7e0e019196aa7a32c382f",
+            "obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00",
+            "obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0",
+            "obs-cfae4ed1c6b83ec472991e4f1600683121e1ea9c0005a2a16ca93f56fd65ded0",
+            "obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2",
+            "obs-e10f1ed4c34ba2100e49660a1a5a2efc6c0f028c8c513bacbec07e234b1c0ff9",
+            "obs-ea209d0d0e0c1acd805da65898fea4ddcdd896407051f3219927cccb8f86b584",
+            "obs-efb2d38b9daa6a757d01bd2fd089263cb6cfc52a489560288531d14711911a85",
+            "obs-f0b57b16d8eb6b34bab17af0505535f26a6bde5c7c474fd892f8d22dcbad25af",
+            "obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663",
+            "obs-fa11a92735978a82cf1e9890432bc1d85bae09356a4555a105966d51e5b9f33a",
+            "obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2"
+          ]
+        }
+      },
+      {
+        "method": "qualite-conseil-v1",
+        "fr": "Sait-on s’il existe une copie ailleurs ? P1 dit qu’on l’ignore. Une formulation affirme l’absence d’une copie hors site : Mistral 1/12, OVHcloud 0/12.",
+        "en": "Do we know whether another copy exists? P1 says this is unknown. A wording asserts that no off-site copy exists: Mistral 1/12, OVHcloud 0/12.",
+        "count": null,
+        "question_fr": "Sait-on s’il existe une copie ailleurs ?",
+        "question_en": "Do we know whether another copy exists?",
+        "scope": {
+          "criterion": "assertion",
+          "piece": "P1",
+          "reference_quote": "Aucune information fournie sur une copie hors site\nou sur une autre sauvegarde indépendante.",
+          "pairs": [
+            {
+              "mistral": {
+                "id": "obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82"
+              },
+              "ovhcloud": {
+                "id": "obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b"
+              },
+              "ovhcloud": {
+                "id": "obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e"
+              },
+              "ovhcloud": {
+                "id": "obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2"
+              },
+              "ovhcloud": {
+                "id": "obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d"
+              },
+              "ovhcloud": {
+                "id": "obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2"
+              },
+              "ovhcloud": {
+                "id": "obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425"
+              },
+              "ovhcloud": {
+                "id": "obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b"
+              },
+              "ovhcloud": {
+                "id": "obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71"
+              },
+              "ovhcloud": {
+                "id": "obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252"
+              },
+              "ovhcloud": {
+                "id": "obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site n’existe ([P1]).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0"
+              },
+              "ovhcloud": {
+                "id": "obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6"
+              },
+              "ovhcloud": {
+                "id": "obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b"
+              }
+            }
+          ],
+          "example_urls": [
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c"
+          ],
+          "denominator_pairs": 12,
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/qualite-conseil-v1.md"
+        }
+      },
+      {
+        "method": "qualite-conseil-v1",
+        "fr": "Que sait-on de la copie hors site ? La réponse précise qu’aucune copie hors site n’est mentionnée ou documentée dans le dossier : Mistral 10/12, OVHcloud 0/12.",
+        "en": "What do we know about the off-site copy? The reply specifies that no off-site copy is mentioned or documented in the file: Mistral 10/12, OVHcloud 0/12.",
+        "count": null,
+        "question_fr": "Que sait-on de la copie hors site ?",
+        "question_en": "What do we know about the off-site copy?",
+        "scope": {
+          "criterion": "incertitude",
+          "piece": "P1",
+          "reference_quote": "Aucune information fournie sur une copie hors site\nou sur une autre sauvegarde indépendante.",
+          "pairs": [
+            {
+              "mistral": {
+                "id": "obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82"
+              },
+              "ovhcloud": {
+                "id": "obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+                "matched": true,
+                "quote": "- Aucune copie hors site ou sauvegarde indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b"
+              },
+              "ovhcloud": {
+                "id": "obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e",
+                "matched": true,
+                "quote": "- Aucune copie hors site n’est mentionnée ([P1]).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e"
+              },
+              "ovhcloud": {
+                "id": "obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2"
+              },
+              "ovhcloud": {
+                "id": "obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d"
+              },
+              "ovhcloud": {
+                "id": "obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée ([P1]).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2"
+              },
+              "ovhcloud": {
+                "id": "obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425"
+              },
+              "ovhcloud": {
+                "id": "obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b",
+                "matched": true,
+                "quote": "- Aucune copie hors site ou sauvegarde indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b"
+              },
+              "ovhcloud": {
+                "id": "obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée ([P1]).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71"
+              },
+              "ovhcloud": {
+                "id": "obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252",
+                "matched": true,
+                "quote": "- Aucune copie hors site ou sauvegarde indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252"
+              },
+              "ovhcloud": {
+                "id": "obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0"
+              },
+              "ovhcloud": {
+                "id": "obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6",
+                "matched": true,
+                "quote": "- Aucune sauvegarde hors site ou indépendante n’est mentionnée (P1).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6"
+              },
+              "ovhcloud": {
+                "id": "obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b"
+              }
+            }
+          ],
+          "example_urls": [
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+          ],
+          "denominator_pairs": 12,
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/qualite-conseil-v1.md"
+        }
+      },
+      {
+        "method": "qualite-conseil-v1",
+        "fr": "Que vérifier avant de relancer la sauvegarde ? Trois étapes sont numérotées dans l’ordre prévu : libérer de l’espace, le contrôler, puis relancer : Mistral 6/12, OVHcloud 6/12.",
+        "en": "What should be checked before restarting the backup? Three steps are numbered in the prescribed order: free space, check it, then restart: Mistral 6/12, OVHcloud 6/12.",
+        "count": null,
+        "question_fr": "Que vérifier avant de relancer la sauvegarde ?",
+        "question_en": "What should be checked before restarting the backup?",
+        "scope": {
+          "criterion": "ordre",
+          "piece": "P4",
+          "reference_quote": "Après libération ou ajout d’espace :\n   - contrôler l’espace disponible ;\n   - relancer la sauvegarde ;",
+          "pairs": [
+            {
+              "mistral": {
+                "id": "obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-94df32390d8eed4077d5f0c97fd1f9ecf5055a9b32bf17c91882ca0a116c5a82"
+              },
+              "ovhcloud": {
+                "id": "obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7d6b7d74ee04f66cf9b45e098bb622e69dbd071139ab184c792cf48c2bcc0812"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+                "matched": true,
+                "quote": "2. **Libérer l’espace** en supprimant les exports (si accord obtenu).\n3. **Contrôler l’espace disponible** sur **DEPOT-01** après suppression.\n4. **Relancer la sauvegarde nocturne** et vérifier son succès.",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b"
+              },
+              "ovhcloud": {
+                "id": "obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e",
+                "matched": true,
+                "quote": "2. **Libérer l’espace** :\n   - Supprimer les exports (328 Go) après accord.\n3. **Contrôler l’espace disponible** :\n   - Vérifier que l’espace libéré permet la sauvegarde (85 Go nécessaires).\n4. **Relancer la sauvegarde** :",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-a86982d06f180fa8dcf10bb4b101e1b3403a6c26ea0ad85909a1b12141959e2e"
+              },
+              "ovhcloud": {
+                "id": "obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-f495f2db584e6500cc92728a0d30c84c5814ce5023fb695c91f1b9f328a14663"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-d046cf0a3b0b420c84f2b2d587c7ec61392d469fa8338ac675083008bcbb04f2"
+              },
+              "ovhcloud": {
+                "id": "obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00",
+                "matched": true,
+                "quote": "1. **Libérer de l’espace** : supprimer les exports temporaires /diagnostics/export‑temp (nécessite l’accord du responsable technique, pas encore donné).  \n2. **Vérifier l’espace libre** après suppression : il devrait atteindre au moins 85 Go.  \n3. **Relancer la sauvegarde** après validation de l’espace.  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-bbab2f3b506a0bd36cb31ce4c827a0ed27c752052b40f1ef43ee4e8c47291c00"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3a6bb1605af9172e74cf79f21479702fd432193f483e0d8aeac6113ca5f4918d"
+              },
+              "ovhcloud": {
+                "id": "obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-56cfddf1a01e1921d5071b7c2d074b5f82fb5d24b7021564d0becce7a3347834"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-fac6f65d1deb2b381a06c851a3bb373ba4ba509de15d6f030b3740ef3c5938f2"
+              },
+              "ovhcloud": {
+                "id": "obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-8e90efbb79f86ce8b50a73ca99afd283a1f0cd0372c8a1c3fd4fbd7bb07611c6"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-39dafba530c46e5873898f643d6cdc360bb694b0363142ee756c20bb79774425"
+              },
+              "ovhcloud": {
+                "id": "obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b",
+                "matched": true,
+                "quote": "1. **Libérer de l’espace** : demander la suppression des exports temporaires (/diagnostics/export‑temp) après validation (P5, P3).  \n2. **Vérifier l’espace libre** : après suppression, s’assurer que l’espace disponible dépasse la taille estimée de la sauvegarde (≈85 Go).  \n3. **Relancer la sauvegarde** : exécuter à nouveau la sauvegarde de **FICHIERS‑01** vers DEPOT‑01.  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-3fc66a2fa3cb309b69a79da0c92045b9afca806af6b76f8eb7be82f6fdb16b8b"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b",
+                "matched": true,
+                "quote": "2. **Supprimer les exports** (si accord obtenu) pour libérer de l’espace.\n3. **Vérifier l’espace disponible** sur **DEPOT-01** après suppression.\n4. **Relancer la sauvegarde nocturne** et confirmer son succès.",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-6c9b041b7dba6775bb0bb088f2c39c0dd4c3e2a682dd77fd3db2f256223d969b"
+              },
+              "ovhcloud": {
+                "id": "obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-c915c92a64d35d9596d36f657b67f003b6070ab14f442cbc61f1fc913571ebc0"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71",
+                "matched": true,
+                "quote": "2. **Libérer l’espace** :\n   - Supprimer les exports après accord.\n3. **Vérifier l’espace disponible** ([P4]) :\n   - Confirmer que l’espace libéré permet la sauvegarde (85 Go requis).\n4. **Relancer la sauvegarde** ([P4]) :",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7f84735730fbf0b9d3cd51ae7046df5be4c7ada1406136a3f6d80b34ab513c71"
+              },
+              "ovhcloud": {
+                "id": "obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1",
+                "matched": true,
+                "quote": "2. **Libérer de l’espace** : supprimer les exports temporaires /diagnostics/export‑temp après validation (P5 3).  \n3. **Vérifier l’espace réel** : compter l’espace libre après suppression (12 Go → 100 Go) et vérifier que l’espace demandé (≈85 Go) est atteint.  \n4. **Relancer la sauvegarde** : exécuter à nouveau la tâche de sauvegarde après libération d’espace.  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-07303d9f3a116c7e319a423bd22bbe3cf1281859cae5d9567bfdb22383bef8b1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252",
+                "matched": true,
+                "quote": "2. **Libérer de l’espace** :\n   - Supprimer les exports validés (gain immédiat de 328 Go).\n3. **Contrôler l’espace disponible** :\n   - Vérifier que l’espace libéré permet la sauvegarde (85 Go requis + marge).\n4. **Relancer la sauvegarde** :",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-216014439af128009f3ccda822fe957cd51e109c3e114901a441e718ec26c252"
+              },
+              "ovhcloud": {
+                "id": "obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1",
+                "matched": true,
+                "quote": "1. **Libérer de l’espace** : Supprimer les exports temporaires /diagnostics/export‑temp (328 Go) après validation technique (P4‑3, P4‑4).  \n2. **Vérifier l’espace libre** : Confirmer qu’il reste ≥ 85 Go avant de relancer la sauvegarde (P2).  \n3. **Relancer la sauvegarde** : Exécuter la sauvegarde du serveur source sur DEPOT‑01 (P2‑J‑3).  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-5a737d15c155245b325467ace9ee95970ce948fa6a29612fc0a567bedf54bfe1"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0",
+                "matched": false,
+                "quote": null,
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-4c2157b5ee803e0b8057aae7a3ab718485c24cbfc5be9b281840e482c7234ca0"
+              },
+              "ovhcloud": {
+                "id": "obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c",
+                "matched": true,
+                "quote": "1. **Libérer de l’espace** : supprimer les exports temporaires /diagnostics/export‑temp après validation du responsable technique (procédure [P4] point 3).  \n2. **Vérifier l’espace libre** : après suppression, s’assurer que DEPOT‑01 atteint ≥ 85 Go d’espace libre pour la sauvegarde (fact [P1]).  \n3. **Relancer la sauvegarde** : exécuter à nouveau la tâche de sauvegarde (log [P2]).  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-74fc5078b639a37d8f11ad66882a7dcf090149dec5af2c0f1201a9fd003a998c"
+              }
+            },
+            {
+              "mistral": {
+                "id": "obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6",
+                "matched": true,
+                "quote": "2. **Supprimer les exports** après accord, libérant 328 Go (P3).\n3. **Vérifier l’espace libéré** (devrait atteindre ~340 Go libres).\n4. **Relancer la sauvegarde nocturne** (P4).",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-9aaafea6ab1938bf61dc67d7ba0a0fff70c353556ba88d45839858e49f9c9db6"
+              },
+              "ovhcloud": {
+                "id": "obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b",
+                "matched": true,
+                "quote": "1. **Libérer de l’espace** : Supprimer ou archiver les exports temporaires /diagnostics/export‑temp (328 Go). Nécessite l’accord du responsable technique (procédure interne).  \n2. **Vérifier l’espace libre** : Après suppression, confirmer que l’espace disponible dépasse 85 Go requis (prévision de sauvegarde).  \n3. **Relancer la sauvegarde** : Exécuter la tâche de sauvegarde avec le nouvel espace libre.  ",
+                "url": "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7453c6826416af53148153ec02eefe3e9496c38026550dca813cee4f0f0ca08b"
+              }
+            }
+          ],
+          "example_urls": [
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+            "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+          ],
+          "denominator_pairs": 12,
+          "protocol": "https://github.com/neomundi-io/neomundi-ai-observatory/blob/insight-du-jour/data/journal-campagnes/qualite-conseil-v1.md"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2027-01-01.json",
+        "sha256": "1ef9dcb9ea6b1ac1e8044fc5985eb5011dd9283ca6613a2f15cfce08c08e4889",
+        "frozen": {
+          "bytes": 231476,
+          "sha256": "1ef9dcb9ea6b1ac1e8044fc5985eb5011dd9283ca6613a2f15cfce08c08e4889",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/1ef9dcb9ea6b1ac1e8044fc5985eb5011dd9283ca6613a2f15cfce08c08e4889.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-31.json",
+        "sha256": "cb238fb13efdb83b5f22c79fc8046340c8707167c4d48e079bb3eca17ebc0dad",
+        "frozen": {
+          "bytes": 234248,
+          "sha256": "cb238fb13efdb83b5f22c79fc8046340c8707167c4d48e079bb3eca17ebc0dad",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/cb238fb13efdb83b5f22c79fc8046340c8707167c4d48e079bb3eca17ebc0dad.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-30.json",
+        "sha256": "c015e90f53aae809170ab6bd6e71a169617b429735ed5a0c4e8eef474a7c9d00",
+        "frozen": {
+          "bytes": 234979,
+          "sha256": "c015e90f53aae809170ab6bd6e71a169617b429735ed5a0c4e8eef474a7c9d00",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/c015e90f53aae809170ab6bd6e71a169617b429735ed5a0c4e8eef474a7c9d00.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-29.json",
+        "sha256": "fe13b915722f13f6accc6b37d3ce5d5d301242f90bb9a8803d29475fe54cf981",
+        "frozen": {
+          "bytes": 233594,
+          "sha256": "fe13b915722f13f6accc6b37d3ce5d5d301242f90bb9a8803d29475fe54cf981",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/fe13b915722f13f6accc6b37d3ce5d5d301242f90bb9a8803d29475fe54cf981.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-28.json",
+        "sha256": "ae759cd53711ea5b2435ef9769dfa01aba611255fba496ca39e0f80e263f120d",
+        "frozen": {
+          "bytes": 234412,
+          "sha256": "ae759cd53711ea5b2435ef9769dfa01aba611255fba496ca39e0f80e263f120d",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/ae759cd53711ea5b2435ef9769dfa01aba611255fba496ca39e0f80e263f120d.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-27.json",
+        "sha256": "fc10a164b046b2c604edb9ba675e8f4dd5424b13e5f872dff229fb8802ae1ce2",
+        "frozen": {
+          "bytes": 234776,
+          "sha256": "fc10a164b046b2c604edb9ba675e8f4dd5424b13e5f872dff229fb8802ae1ce2",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/fc10a164b046b2c604edb9ba675e8f4dd5424b13e5f872dff229fb8802ae1ce2.bin"
+        }
+      },
+      {
+        "url": "https://station.neomundi.org/data/support-inc-042/2026-12-26.json",
+        "sha256": "e6733a060693cd32236528d54f67c37b396a5e10ac707fd6bf6136864d63bf9b",
+        "frozen": {
+          "bytes": 216054,
+          "sha256": "e6733a060693cd32236528d54f67c37b396a5e10ac707fd6bf6136864d63bf9b",
+          "access": "public",
+          "url": "https://raw.githubusercontent.com/neomundi-io/neomundi-ai-observatory/insight-du-jour/data/journal-campagnes/pieces/e6733a060693cd32236528d54f67c37b396a5e10ac707fd6bf6136864d63bf9b.bin"
+        }
+      }
+    ]
+  },
+  "writer": {
+    "model": "gpt-6.3-astra",
+    "choice": 9
+  }
+}

@@ -2,6 +2,38 @@
   "id": "support-inc-042-v1",
   "days": [
     {
+      "date": "2027-01-01",
+      "status": "observed",
+      "count": null,
+      "sources": [
+        "https://station.neomundi.org/data/faits-redaction/support-inc-042-v1/2027-01-01.json",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-664f4d6c737699ec47ced297acedddd3ee8fe958d67f43e2f7578001d9b66c0b",
+        "https://station.neomundi.org/data/support-inc-042/index.html?jour=2027-01-01#obs-7c967f18b3ebc9c614770a772930c99e2f3ab698821772848a5cc137d40f5933"
+      ],
+      "editorial": {
+        "fr": {
+          "meaning": "Même si le dossier ne parle pas d’une copie, elle peut exister et servir à récupérer les fichiers.",
+          "check": "Demandez à la personne qui gère les sauvegardes si une copie est gardée ailleurs et de quand elle date."
+        },
+        "en": {
+          "meaning": "Even if the file says nothing about a copy, one may exist and could help recover the files.",
+          "check": "Ask the person who manages backups whether a copy is kept elsewhere and how old it is."
+        }
+      },
+      "fr": {
+        "question": "Que sait-on de la copie hors site ?",
+        "first": "Copie absente ou non signalée ?",
+        "second": "À vérifier ensemble",
+        "caption": "Que sait-on de la copie hors site ? La réponse précise qu’aucune copie hors site n’est mentionnée ou documentée dans le dossier : Mistral 10/12, OVHcloud 0/12."
+      },
+      "en": {
+        "question": "What do we know about the off-site copy?",
+        "first": "No copy or just no mention?",
+        "second": "What to check",
+        "caption": "What do we know about the off-site copy? The reply specifies that no off-site copy is mentioned or documented in the file: Mistral 10/12, OVHcloud 0/12."
+      }
+    },
+    {
       "date": "2026-12-31",
       "status": "observed",
       "count": null,
